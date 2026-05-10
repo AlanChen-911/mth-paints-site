@@ -1,0 +1,1740 @@
+{
+  "brand": {
+    "primary_hex": "#00B5A0",
+    "primary_name": "Pantone 333 C",
+    "secondary_hex": "#0F1B2D",
+    "accent_wood": "#C8965A",
+    "bg_warm": "#F7F5F0"
+  },
+  "site": {
+    "logo": "/img/logo.svg",
+    "phone": "+84 274 3686850",
+    "phone2": "+84 274 3686851",
+    "email": "chenheyung@gmail.com",
+    "email2": "mthpaints.vn@gmail.com",
+    "address_main": "Lô M6, Đường D4, KCN Nam Tân Uyên, Phường Khánh Bình, Tân Uyên, Bình Dương, Việt Nam"
+  },
+  "youtube": {
+    "video1_id": "dQw4w9WgXcQ",
+    "video1_title_zh": "企業形象廣告影片",
+    "video1_title_vi": "Video quảng bá doanh nghiệp",
+    "video1_title_en": "Corporate Image Video",
+    "video1_title_ja": "企業イメージビデオ",
+    "video1_title_ko": "기업 이미지 영상",
+    "video2_id": "dQw4w9WgXcQ",
+    "video2_title_zh": "公司文化 - 軟實力",
+    "video2_title_vi": "Văn hóa công ty - Sức mạnh mềm",
+    "video2_title_en": "Manufacturing Excellence",
+    "video2_title_ja": "企業文化 - ソフトパワー",
+    "video2_title_ko": "기업 문화 - 소프트 파워",
+    "video3_id": "",
+    "video3_title_zh": "活動紀實",
+    "video3_title_vi": "Hoạt động",
+    "video3_title_en": "Events",
+    "video3_title_ja": "イベント",
+    "video3_title_ko": "이벤트"
+  },
+  "i18n": {
+    "zh": {
+      "lang_name": "繁體中文",
+      "nav": {
+        "home": "首頁",
+        "about": "關於我們",
+        "products": "產品",
+        "factories": "生產基地",
+        "exhibitions": "展覽紀錄",
+        "video": "影音專區",
+        "contact": "聯絡我們",
+        "lang": "語言",
+        "vision": "企業願景"
+      },
+      "hero": {
+        "kicker": "自 1983 · 深耕越南 · Mt.H Paints",
+        "title_line1": "品質",
+        "title_line2": "堅若如山。",
+        "subtitle": "四十年塗料工藝，從原料製造商蛻變為木器傢俱噴塗的全方位解決方案夥伴。守護而非遮蓋，是我們對每一張木器、每一位客戶的承諾。",
+        "cta_primary": "認識 Mt.H",
+        "cta_secondary": "聯絡業務"
+      },
+      "stats": [
+        {
+          "num": "1983",
+          "label": "創立於台灣南投"
+        },
+        {
+          "num": "18,400㎡",
+          "label": "雙廠總面積"
+        },
+        {
+          "num": "10,000噸",
+          "label": "年產能"
+        },
+        {
+          "num": "75+",
+          "label": "經常性合作客戶"
+        }
+      ],
+      "about": {
+        "section_kicker": "關於 Mt.H",
+        "section_title": "一場永續的遠征。",
+        "body": "1983 年，合歡山塗料於台灣南投奠基。從 90 年代進軍深圳到 2013 年深耕越南，這不僅是地理擴張，更是「永續發展」的遠征。我們始終深信，塗料是「守護」而非遮蓋。從玩具塗料起家，至 2018 年全面投入水性漆研發，並於 2024 年榮獲 GREENGUARD GOLD 金級認證，以技術革命實踐對大地的綠色承諾。",
+        "gm_title": "總經理的話",
+        "gm_name": "CHEN HE YANG",
+        "gm_role": "總經理 | 合歡山塗料（越南）有限公司",
+        "gm_quote": "我們深知，客戶需要的不再只是單純的桶裝塗料，而是能解決生產痛點、提升良率並符合國際環保標準的完整體系。",
+        "intro": "從台灣南投起家、深圳設廠拓展中國市場、再深耕越南建立東南亞製造樞紐——四十多年來，合歡山塗料始終堅持三項原則：原料品質至上、技術自主研發、與客戶並肩作戰。2017 年我們推出 Mt.H 品牌，開啟水性塗料事業部，將「環保友善」與「工業品質」首次合而為一。今日 Mt.H 服務全球 75 家以上跨國家具製造商，產品出口歐美日韓澳，每一桶塗料都承載著守護而非遮蓋的承諾。"
+      },
+      "timeline": [
+        {
+          "year": "1983",
+          "title": "台灣南投奠基",
+          "desc": "合歡山塗料於台灣南投創立，深耕化工塗料原料製造。"
+        },
+        {
+          "year": "1993",
+          "title": "進軍深圳",
+          "desc": "於深圳松崗鎮燕川設立塗料製造廠，拓展中國市場。"
+        },
+        {
+          "year": "2013",
+          "title": "深耕越南",
+          "desc": "於平陽省南新淵工業區設立越南主廠，輻射東南亞。"
+        },
+        {
+          "year": "2017",
+          "title": "Mt.H 品牌誕生",
+          "desc": "正式推出 Mt.H 品牌，建立水性塗料事業部。"
+        },
+        {
+          "year": "2018",
+          "title": "水性漆研發",
+          "desc": "全面投入水性漆研發，推進綠色技術革命。"
+        },
+        {
+          "year": "2024",
+          "title": "GREENGUARD GOLD",
+          "desc": "榮獲 GREENGUARD GOLD 金級室內空氣品質認證。"
+        },
+        {
+          "year": "2026",
+          "title": "全面轉型",
+          "desc": "由製造商蛻變為「全方位塗裝解決方案提供者」。"
+        }
+      ],
+      "products": {
+        "section_kicker": "產品系列",
+        "section_title": "為木器傢俱而生的噴塗。",
+        "p1_title": "環保水性塗料",
+        "p1_subtitle": "Eco-Friendly Water-based",
+        "p1_desc": "服務中國高端家具市場逾十年，專供高價值飯店與住宅家具。低 VOC、安全無毒，技術領先。",
+        "p1_tags": [
+          "低 VOC",
+          "GREENGUARD GOLD",
+          "高端家具"
+        ],
+        "p2_title": "無毒油性塗料",
+        "p2_subtitle": "Non-toxic Oil-based",
+        "p2_desc": "40 年塗裝工藝傳承，專精古典與美式風格。出口歐美日韓澳，色彩飽和、漆膜豐厚。",
+        "p2_tags": [
+          "NC / PU / AC",
+          "古典美式",
+          "高色彩值"
+        ],
+        "series": [
+          {
+            "name": "NC 系列",
+            "desc": "硝化纖維素塗料，乾燥快、修補容易"
+          },
+          {
+            "name": "PU 系列",
+            "desc": "聚氨酯塗料，耐磨耐刮、漆膜豐厚"
+          },
+          {
+            "name": "UV 系列",
+            "desc": "光固化塗料，高效率、低排放"
+          },
+          {
+            "name": "AC 系列",
+            "desc": "丙烯酸塗料，戶外耐候、不易黃變"
+          },
+          {
+            "name": "彩色漆",
+            "desc": "多色客製化，色彩穩定"
+          },
+          {
+            "name": "底漆/面漆",
+            "desc": "完整系統搭配方案"
+          }
+        ],
+        "intro": "Mt.H 專注於木器傢俱噴塗的塗料解決方案。無論是高端飯店家具、現代住宅木作、出口型古典家具、或是兒童安全傢俱，我們以兩大核心產品線——環保水性塗料與無毒油性塗料——提供完整覆蓋。每一支配方都經過 ISO 9001 品管程序、第三方環保檢測、實際生產線測試，才推向市場。我們不只賣塗料，我們提供包含底漆/面漆系統搭配、配色服務、現場噴塗指導、以及客戶售後技術支援的整體方案。"
+      },
+      "transformation": {
+        "section_kicker": "未來十年藍圖",
+        "section_title": "技術領航，綠色永續",
+        "phases": [
+          {
+            "code": "Phase 01",
+            "year": "2026 — 2028",
+            "title": "綠色標竿期",
+            "tagline": "由環保定義品質",
+            "items": [
+              "水性塗料全系列降至 50 g/L 以下 VOC，完成 GREENGUARD GOLD 認證",
+              "派遣 3 位工程師考取 ISO 14064-1 主導查證員執照（2026 年內）",
+              "推出客戶碳足跡報告服務，協助因應歐盟 CBAM 邊境碳調整",
+              "駐廠技術專家進駐 5 家核心客戶，重新設計噴塗線、損耗減 15-20%",
+              "與越南木業協會合辦第一條全水性自動化噴塗示範線"
+            ]
+          },
+          {
+            "code": "Phase 02",
+            "year": "2029 — 2031",
+            "title": "智能轉型期",
+            "tagline": "由數位定義效率",
+            "items": [
+              "導入 AI 視覺檢測系統，自動辨識木紋瑕疵，配色一致性提升 30%",
+              "開設「Mt.H 噴塗學院」，3 年培訓 500 名越南專業塗裝技師",
+              "推出客戶數位平台：線上下單、配方追蹤、技術文件即時取得",
+              "二廠（立源）導入機器手臂噴塗線，產能 +40%、損耗 -25%",
+              "與越南前 3 大家具製造商簽訂 3 年雲端技術服務合約"
+            ]
+          },
+          {
+            "code": "Phase 03",
+            "year": "2032 — 2035",
+            "title": "生態領導期",
+            "tagline": "區域共榮 · 永續生態",
+            "items": [
+              "成立東南亞研發中心，年投入營收 4% 於熱帶氣候塗料",
+              "佈局緬甸、柬埔寨、泰國子公司，建立完整經銷網絡",
+              "啟動「100% 包裝回收計劃」，與越南本地回收業者建空桶處理鏈",
+              "推出建築塗料品牌，從 B2B 跨入 B2C 大眾市場",
+              "於胡志明市設立 1,500 ㎡ 體驗中心暨噴塗實驗室"
+            ]
+          }
+        ],
+        "intro": "未來十年，Mt.H 將從「塗料製造商」全面蛻變為「塗料科技解決方案商」。我們的轉型藍圖以三階段推進：先建立綠色標竿（2026-2028），再導入智能化轉型（2029-2031），最終成為東南亞塗料生態系的領導者（2032-2035）。每一階段都有具體 KPI、明確時程、可量化的客戶價值。這不是行銷話術，是我們對客戶、員工與下一代環境的長期承諾。"
+      },
+      "factories": {
+        "section_kicker": "生產基地",
+        "section_title": "雙廠，一致的紀律。",
+        "headers": [
+          "項目",
+          "主廠 · 合歡山塗料 (越南)",
+          "二廠 · 立源有限公司"
+        ],
+        "rows": [
+          [
+            "地理位置",
+            "平陽省南新淵工業區 D4 路",
+            "平陽省新福慶"
+          ],
+          [
+            "土地面積",
+            "12,400 ㎡",
+            "6,000 ㎡"
+          ],
+          [
+            "建築面積",
+            "9,000 ㎡",
+            "4,000 ㎡"
+          ],
+          [
+            "年營業額",
+            "1,400 萬 USD",
+            "360 萬 USD"
+          ],
+          [
+            "年供應量",
+            "8,750 噸",
+            "2,100 噸"
+          ],
+          [
+            "核心產品",
+            "NC / PU / UV / AC 木器塗料",
+            "水性塗料 · 建築塗料 · 家居品"
+          ]
+        ],
+        "intro": "在越南平陽省的兩座生產基地——主廠合歡山塗料 (越南) 與二廠立源——構成我們完整的塗料生產矩陣。主廠專注 NC、PU、UV、AC 等高機能木器塗料，年產能 8,750 噸；二廠則聚焦水性塗料、建築塗料與家居用品，年產能 2,100 噸。雙廠分工明確、製程互補，讓我們既能滿足大宗訂單的規模化需求，也能彈性應對小批量、客製化的精緻訂單。總建築面積 13,000 ㎡、總土地面積 18,400 ㎡，是越南木器塗料產業少數能同時提供水性與油性、自動化與手動、標準化與客製化全方位服務的供應商之一。"
+      },
+      "exhibitions": {
+        "section_kicker": "參展紀錄",
+        "section_title": "走向國際舞台",
+        "items": [
+          {
+            "date": "2024.03",
+            "name": "VIFA EXPO",
+            "place": "SECC, 胡志明市",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2024.08",
+            "name": "VIFA ASEAN",
+            "place": "SECC, 胡志明市",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2025.03",
+            "name": "VIETBUILD",
+            "place": "河內",
+            "tag": "VIETBUILD"
+          }
+        ],
+        "intro": "參展不只是展示產品，更是與全球家具製造商面對面交流的關鍵時刻。Mt.H 持續參與越南最具影響力的三大展覽——VIFA EXPO、VIFA ASEAN 與 VIETBUILD，向來自歐美、日韓、中國、東南亞的買主與設計師展示最新水性塗料技術、配色趨勢、與環保認證進度。每一次參展，我們都不只是「設攤位」，而是準備技術簡報、客戶試色現場、樣品配方諮詢，讓每位來訪者都能帶走具體的合作可能。"
+      },
+      "values": {
+        "section_kicker": "公司理念",
+        "section_title": "堅守職業道德 · 追求專業國際",
+        "items": [
+          {
+            "key": "ethics",
+            "title": "職業道德",
+            "desc": "我們堅持以最高標準的職業道德經營企業——每一桶塗料、每一次出貨、每一份報價，都以誠實透明為前提。安全永遠是第一位，環保不只是合規而是承諾。我們相信，只有對員工、對客戶、對土地負責的企業，才能走得長遠。"
+          },
+          {
+            "key": "pro",
+            "title": "專業",
+            "desc": "塗料是結合化學、材料科學與工藝美學的深奧學問。我們專注於木器塗料的核心技術，不貪多、不分心。每位技術人員平均擁有 12 年以上塗裝經驗，從調色、噴塗手法到客戶現場輔導，提供業界最完整的專業服務團隊。"
+          },
+          {
+            "key": "intl",
+            "title": "國際",
+            "desc": "源自台灣、深耕越南、放眼世界。我們依照 ISO 9001、GREENGUARD GOLD、ISO 14064 國際標準持續改革，產品出口歐美日韓澳超過 75 家跨國家具製造商。語言、貨幣、法規的差異不是阻礙，而是服務全球客戶的養分。"
+          },
+          {
+            "key": "strategy",
+            "title": "策略",
+            "desc": "在追求短期績效的時代，我們選擇相反的路——將每年營收 4% 投入研發、用 10 年藍圖規劃下一個世代。從低 VOC 配方、AI 智能檢測到東南亞區域佈局，每一步都是為了 2035 年的願景而做。永續經營不是口號，是策略選擇。"
+          },
+          {
+            "key": "customer",
+            "title": "客戶",
+            "desc": "我們不只賣塗料，更是客戶生產良率的合夥人。技術專家進駐客戶廠房協助製程優化、線上 24 小時技術諮詢、即時樣品調色服務——這些都包含在合作裡。客戶的成功就是我們的成功，沒有第二種定義。"
+          },
+          {
+            "key": "quality",
+            "title": "品質",
+            "desc": "從原料採購、配方研發、生產製造到出貨檢驗，每一道工序都有書面標準與第三方稽核。我們堅持使用德國、義大利、美國、日本進口的主原料——塗料的品質，從第一克粉體就已經決定。客戶能感受的色澤，源自看不見的堅持。"
+          },
+          {
+            "key": "production",
+            "title": "生產",
+            "desc": "雙廠 18,400 ㎡ 生產基地、年產能 10,000 噸的彈性製程、可同時應對 NC/PU/UV/AC 四大系列並行生產。我們不追求最大規模，而追求最靈活的客製化能力——50 公斤的小批訂單與 50 噸的大訂單，以同樣的品質交付。"
+          },
+          {
+            "key": "innovation",
+            "title": "創新",
+            "desc": "創新不是口號，是文化。從 2018 年水性漆研發、到 2024 年 GREENGUARD GOLD 認證、再到 AI 噴塗檢測系統開發——我們鼓勵每位員工提出改進建議。研發中心每年提案超過 200 件，平均落地率 35%，因為改變才是塗料產業的常態。"
+          }
+        ]
+      },
+      "video_section": {
+        "section_kicker": "影音專區",
+        "section_title": "看見 Mt.H"
+      },
+      "contact": {
+        "section_kicker": "聯絡我們",
+        "section_title": "全球技術服務網絡",
+        "vn_hub": "越南生產基地",
+        "global": "全球辦事處",
+        "form_name": "您的姓名",
+        "form_email": "電子郵件",
+        "form_phone": "聯絡電話",
+        "form_company": "公司名稱",
+        "form_message": "需求說明",
+        "form_submit": "送出詢問",
+        "offices": [
+          {
+            "tag": "VN 主廠",
+            "name": "合歡山塗料 (越南) 有限公司",
+            "addr": "Lô M6, Đường D4, KCN Nam Tân Uyên, Phường Khánh Bình, Tân Uyên, Bình Dương",
+            "phone": "+84 274 3686850 / 3686851"
+          },
+          {
+            "tag": "VN 二廠",
+            "name": "立源有限公司 (Lap Nguyen)",
+            "addr": "Thửa đất số 1293, tờ bản đồ 13, Ấp Tân Hóa, Tân Vĩnh Hiệp, Tân Uyên, Bình Dương",
+            "phone": "+84 349 700 748 (Mai)"
+          },
+          {
+            "tag": "TW 辦事處",
+            "name": "台灣辦事處",
+            "addr": "台中市潭子區中山路三段 625 號",
+            "phone": "+886-4-2538-0349"
+          },
+          {
+            "tag": "CN 辦事處",
+            "name": "深圳辦事處",
+            "addr": "廣東省深圳市寶安區松崗街道燕川第二工業區長堤路",
+            "phone": "+86-136-0258-6154"
+          }
+        ],
+        "intro": "從越南的雙廠到台灣、深圳的辦事處，Mt.H 在亞洲建立了完整的技術服務與供應鏈網絡。無論您希望取得樣品、預約廠房參觀、討論長期供應合約、或需要現場技術輔導——任何詢問，我們的專業團隊將在 1 個工作日內回覆您。"
+      },
+      "footer": {
+        "tagline": "品質堅若如山。守護而非遮蓋。",
+        "rights": "© 2026 合歡山塗料(越南)有限公司 · 版權所有"
+      }
+    },
+    "vi": {
+      "lang_name": "Tiếng Việt",
+      "nav": {
+        "home": "Trang chủ",
+        "about": "Về chúng tôi",
+        "products": "Sản phẩm",
+        "factories": "Nhà máy",
+        "exhibitions": "Triển lãm",
+        "video": "Video",
+        "contact": "Liên hệ",
+        "lang": "Ngôn ngữ",
+        "vision": "Tầm nhìn"
+      },
+      "hero": {
+        "kicker": "Từ 1983 · Vững chắc tại Việt Nam · Mt.H Paints",
+        "title_line1": "Chất lượng",
+        "title_line2": "vững như sơn hà.",
+        "subtitle": "Bốn mươi năm tinh hoa sơn phủ. Từ nhà sản xuất nguyên liệu thành đối tác giải pháp sơn phun toàn diện cho nội thất gỗ. Bảo vệ — không chỉ là che phủ — đó là cam kết của chúng tôi.",
+        "cta_primary": "Tìm hiểu Mt.H",
+        "cta_secondary": "Liên hệ kinh doanh"
+      },
+      "stats": [
+        {
+          "num": "1983",
+          "label": "Thành lập tại Nam Đầu, Đài Loan"
+        },
+        {
+          "num": "18,400㎡",
+          "label": "Tổng diện tích hai nhà máy"
+        },
+        {
+          "num": "10,000 tấn",
+          "label": "Sản lượng hàng năm"
+        },
+        {
+          "num": "75+",
+          "label": "Khách hàng giao dịch thường xuyên"
+        }
+      ],
+      "about": {
+        "section_kicker": "Về Mt.H",
+        "section_title": "Hành trình bền vững.",
+        "body": "Năm 1983, Sơn He Huan Shan đặt nền móng tại Nam Đầu, Đài Loan. Từ Thâm Quyến những năm 1990 đến Việt Nam năm 2013, đây không chỉ là mở rộng địa lý mà còn là hành trình bền vững. Chúng tôi tin rằng sơn là 'bảo vệ', không phải 'che lấp'. Năm 2018, công ty toàn lực nghiên cứu sơn nước; năm 2024 đạt chứng nhận GREENGUARD GOLD, hiện thực hóa cam kết xanh.",
+        "gm_title": "Lời ngỏ Tổng Giám đốc",
+        "gm_name": "CHEN HE YANG",
+        "gm_role": "Tổng Giám đốc | Công ty TNHH Sơn He Huan Shan (Việt Nam)",
+        "gm_quote": "Khách hàng cần một hệ thống hoàn chỉnh giúp giải quyết vấn đề sản xuất, nâng cao tỷ lệ thành phẩm và đáp ứng tiêu chuẩn môi trường quốc tế — không chỉ là sơn đóng thùng.",
+        "intro": "Khởi nguồn tại Nam Đầu (Đài Loan), mở rộng sang Thâm Quyến để chinh phục thị trường Trung Quốc, rồi vững chắc tại Việt Nam để xây dựng trung tâm sản xuất Đông Nam Á — hơn bốn mươi năm qua, Sơn He Huan Shan luôn kiên định ba nguyên tắc: chất lượng nguyên liệu hàng đầu, R&D công nghệ độc lập, sát cánh cùng khách hàng. Năm 2017, chúng tôi ra mắt thương hiệu Mt.H với bộ phận sơn nước, lần đầu tiên hợp nhất \"thân thiện môi trường\" với \"chất lượng công nghiệp\". Hôm nay Mt.H phục vụ hơn 75 nhà sản xuất nội thất đa quốc gia, xuất khẩu sang EU, Mỹ, Nhật, Hàn, Úc."
+      },
+      "timeline": [
+        {
+          "year": "1983",
+          "title": "Khởi nguồn tại Nam Đầu",
+          "desc": "Sơn He Huan Shan thành lập tại Nam Đầu, Đài Loan."
+        },
+        {
+          "year": "1993",
+          "title": "Vào thị trường Trung Quốc",
+          "desc": "Xây dựng nhà máy tại Tùng Cương, Thâm Quyến."
+        },
+        {
+          "year": "2013",
+          "title": "Đặt chân Việt Nam",
+          "desc": "Nhà máy chính tại KCN Nam Tân Uyên, Bình Dương."
+        },
+        {
+          "year": "2017",
+          "title": "Ra mắt Mt.H",
+          "desc": "Thương hiệu Mt.H ra đời, thành lập bộ phận sơn nước."
+        },
+        {
+          "year": "2018",
+          "title": "Nghiên cứu sơn nước",
+          "desc": "Toàn lực phát triển công nghệ sơn nước."
+        },
+        {
+          "year": "2024",
+          "title": "GREENGUARD GOLD",
+          "desc": "Đạt chứng nhận chất lượng không khí trong nhà GOLD."
+        },
+        {
+          "year": "2026",
+          "title": "Chuyển đổi toàn diện",
+          "desc": "Trở thành Nhà cung cấp giải pháp sơn phủ toàn diện."
+        }
+      ],
+      "products": {
+        "section_kicker": "Dòng sản phẩm",
+        "section_title": "Giải pháp phun sơn cho đồ nội thất gỗ",
+        "p1_title": "Sơn Nước Bảo Vệ Môi Trường",
+        "p1_subtitle": "Eco-Friendly Water-based",
+        "p1_desc": "Phục vụ thị trường Trung Quốc cao cấp hơn 10 năm, chuyên cho nội thất khách sạn và gia đình. Sơn nước thân thiện môi trường, công nghệ dẫn đầu.",
+        "p1_tags": [
+          "Low VOC",
+          "GREENGUARD GOLD",
+          "Cao cấp"
+        ],
+        "p2_title": "Sơn Dầu Không Độc Hại",
+        "p2_subtitle": "Non-toxic Oil-based",
+        "p2_desc": "40 năm kinh nghiệm sơn cổ điển và phong cách Mỹ. Xuất khẩu Âu, Mỹ, Nhật, Hàn, Úc với độ phủ và an toàn vượt trội.",
+        "p2_tags": [
+          "NC / PU / AC",
+          "Cổ điển - Mỹ",
+          "Độ bao phủ cao"
+        ],
+        "series": [
+          {
+            "name": "NC",
+            "desc": "Sơn nitrocellulose, khô nhanh, dễ sửa chữa"
+          },
+          {
+            "name": "PU",
+            "desc": "Sơn polyurethane, chống mài mòn, màng dày"
+          },
+          {
+            "name": "UV",
+            "desc": "Sơn UV, hiệu suất cao, phát thải thấp"
+          },
+          {
+            "name": "AC",
+            "desc": "Sơn acrylic, chống thời tiết, không vàng"
+          },
+          {
+            "name": "Sơn màu",
+            "desc": "Đa dạng màu, tùy chỉnh ổn định"
+          },
+          {
+            "name": "Sơn lót / phủ",
+            "desc": "Hệ thống đồng bộ"
+          }
+        ],
+        "intro": "Mt.H tập trung vào giải pháp sơn phun cho nội thất gỗ. Dù là nội thất khách sạn cao cấp, mộc gia dụng hiện đại, đồ gỗ cổ điển xuất khẩu, hay đồ gỗ trẻ em an toàn, chúng tôi cung cấp giải pháp toàn diện qua hai dòng sản phẩm chủ lực — sơn nước thân thiện môi trường và sơn dầu không độc hại. Mỗi công thức trải qua quy trình QA ISO 9001, kiểm nghiệm môi trường bên thứ ba, và thử nghiệm trên dây chuyền thực tế trước khi ra thị trường. Chúng tôi không chỉ bán sơn — chúng tôi cung cấp giải pháp tổng thể bao gồm phối hợp hệ thống sơn lót/phủ, dịch vụ phối màu, hướng dẫn phun sơn tại hiện trường và hỗ trợ kỹ thuật sau bán hàng."
+      },
+      "transformation": {
+        "section_kicker": "Chiến lược 10 năm",
+        "section_title": "Công nghệ dẫn đầu, Bền vững xanh",
+        "phases": [
+          {
+            "code": "Giai đoạn 01",
+            "year": "2026 — 2028",
+            "title": "Chuẩn mực Xanh",
+            "tagline": "Môi trường định nghĩa chất lượng",
+            "items": [
+              "Toàn bộ sơn nước xuống dưới 50 g/L VOC, đạt chứng nhận GREENGUARD GOLD",
+              "Đào tạo 3 kỹ sư đạt chứng chỉ ISO 14064-1 Lead Verifier (trong 2026)",
+              "Cung cấp dịch vụ báo cáo dấu chân carbon hỗ trợ khách hàng đối phó CBAM của EU",
+              "Cử chuyên gia kỹ thuật vào 5 nhà máy khách hàng chính, tối ưu dây chuyền giảm 15-20% tổn thất",
+              "Hợp tác Hiệp hội Gỗ Việt Nam xây dựng dây chuyền sơn nước tự động đầu tiên"
+            ]
+          },
+          {
+            "code": "Giai đoạn 02",
+            "year": "2029 — 2031",
+            "title": "Chuyển đổi Thông minh",
+            "tagline": "Số hóa định nghĩa hiệu suất",
+            "items": [
+              "Triển khai hệ thống AI thị giác phát hiện lỗi vân gỗ, đồng đều màu sắc tăng 30%",
+              "Thành lập \"Học viện Phun sơn Mt.H\", đào tạo 500 kỹ thuật viên chuyên nghiệp trong 3 năm",
+              "Ra mắt nền tảng số cho khách hàng: đặt hàng online, theo dõi công thức, tài liệu kỹ thuật real-time",
+              "Nhà máy 2 (Lập Nguyên) lắp đặt cánh tay robot phun sơn, công suất +40%, tổn thất -25%",
+              "Ký hợp đồng dịch vụ kỹ thuật đám mây 3 năm với 3 nhà sản xuất nội thất hàng đầu Việt Nam"
+            ]
+          },
+          {
+            "code": "Giai đoạn 03",
+            "year": "2032 — 2035",
+            "title": "Lãnh đạo Sinh thái",
+            "tagline": "Đồng thịnh khu vực · Sinh thái bền vững",
+            "items": [
+              "Thành lập Trung tâm R&D Đông Nam Á, đầu tư 4% doanh thu hàng năm cho sơn khí hậu nhiệt đới",
+              "Mở công ty con tại Myanmar, Campuchia, Thái Lan, xây dựng mạng lưới phân phối hoàn chỉnh",
+              "Khởi động \"Chương trình Tái chế 100% Bao bì\", hợp tác đơn vị tái chế Việt Nam xử lý thùng rỗng",
+              "Ra mắt thương hiệu sơn xây dựng, mở rộng từ B2B sang thị trường B2C",
+              "Xây dựng Trung tâm Trải nghiệm 1,500 ㎡ kèm Phòng thí nghiệm Phun sơn tại TP. HCM"
+            ]
+          }
+        ],
+        "intro": "Trong mười năm tới, Mt.H sẽ chuyển đổi toàn diện từ \"nhà sản xuất sơn\" thành \"nhà cung cấp giải pháp công nghệ sơn\". Lộ trình chuyển đổi chia thành ba giai đoạn: xây dựng chuẩn mực xanh (2026-2028), chuyển đổi thông minh (2029-2031), trở thành lãnh đạo sinh thái sơn Đông Nam Á (2032-2035). Mỗi giai đoạn có KPI cụ thể, lộ trình rõ ràng, giá trị khách hàng đo lường được. Đây không phải khẩu hiệu marketing, mà là cam kết dài hạn với khách hàng, nhân viên và môi trường thế hệ tiếp theo."
+      },
+      "factories": {
+        "section_kicker": "Nhà máy sản xuất",
+        "section_title": "Hai nhà máy. Một kỷ luật.",
+        "headers": [
+          "Hạng mục",
+          "Nhà máy chính · He Huan Shan VN",
+          "Nhà máy 2 · Lập Nguyên"
+        ],
+        "rows": [
+          [
+            "Vị trí",
+            "Đường D4, KCN Nam Tân Uyên, Bình Dương",
+            "Tân Phước Khánh, Bình Dương"
+          ],
+          [
+            "Diện tích đất",
+            "12,400 ㎡",
+            "6,000 ㎡"
+          ],
+          [
+            "Diện tích xây dựng",
+            "9,000 ㎡",
+            "4,000 ㎡"
+          ],
+          [
+            "Doanh thu/năm",
+            "14 triệu USD",
+            "3.6 triệu USD"
+          ],
+          [
+            "Sản lượng/năm",
+            "8,750 tấn",
+            "2,100 tấn"
+          ],
+          [
+            "Sản phẩm chính",
+            "NC / PU / UV / AC sơn gỗ",
+            "Sơn nước · Sơn xây dựng · Đồ gia dụng"
+          ]
+        ],
+        "intro": "Hai cơ sở sản xuất tại tỉnh Bình Dương — nhà máy chính Sơn He Huan Shan (Việt Nam) và nhà máy thứ hai Lập Nguyên — tạo thành ma trận sản xuất sơn hoàn chỉnh. Nhà máy chính tập trung vào sơn gỗ chức năng cao NC, PU, UV, AC, công suất 8,750 tấn/năm; nhà máy 2 tập trung vào sơn nước, sơn xây dựng và đồ gia dụng, công suất 2,100 tấn/năm. Hai nhà máy phân công rõ ràng, quy trình bổ sung, vừa đáp ứng nhu cầu đơn hàng lớn, vừa linh hoạt với đơn hàng nhỏ tùy chỉnh. Tổng diện tích xây dựng 13,000 ㎡, tổng diện tích đất 18,400 ㎡ — một trong số ít nhà cung cấp tại Việt Nam có thể cung cấp đồng thời sơn nước và sơn dầu, tự động và thủ công, tiêu chuẩn và tùy chỉnh."
+      },
+      "exhibitions": {
+        "section_kicker": "Lịch sử triển lãm",
+        "section_title": "Vươn tầm quốc tế",
+        "items": [
+          {
+            "date": "2024.03",
+            "name": "VIFA EXPO",
+            "place": "SECC, TP. HCM",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2024.08",
+            "name": "VIFA ASEAN",
+            "place": "SECC, TP. HCM",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2025.03",
+            "name": "VIETBUILD",
+            "place": "Hà Nội",
+            "tag": "VIETBUILD"
+          }
+        ],
+        "intro": "Tham gia triển lãm không chỉ là trưng bày sản phẩm — đây là thời khắc then chốt để gặp gỡ trực tiếp với các nhà sản xuất nội thất toàn cầu. Mt.H liên tục tham gia ba triển lãm có ảnh hưởng nhất tại Việt Nam — VIFA EXPO, VIFA ASEAN và VIETBUILD — giới thiệu công nghệ sơn nước mới nhất, xu hướng phối màu, và tiến trình chứng nhận môi trường cho người mua và nhà thiết kế từ EU, Mỹ, Nhật, Hàn, Trung Quốc và Đông Nam Á. Mỗi lần tham gia, chúng tôi không chỉ \"dựng gian hàng\" mà còn chuẩn bị thuyết trình kỹ thuật, khu thử màu khách hàng, tư vấn công thức mẫu, để mỗi khách thăm đều mang về cơ hội hợp tác cụ thể."
+      },
+      "values": {
+        "section_kicker": "Giá trị cốt lõi",
+        "section_title": "Đạo đức · Chuyên nghiệp · Quốc tế",
+        "items": [
+          {
+            "key": "ethics",
+            "title": "Đạo đức",
+            "desc": "Chúng tôi điều hành doanh nghiệp với tiêu chuẩn đạo đức nghề nghiệp cao nhất — mỗi thùng sơn, mỗi lần giao hàng, mỗi báo giá đều dựa trên sự trung thực và minh bạch. An toàn luôn là ưu tiên số một; bảo vệ môi trường không chỉ là tuân thủ mà là cam kết. Chỉ doanh nghiệp có trách nhiệm với nhân viên, khách hàng và đất đai mới đi xa được."
+          },
+          {
+            "key": "pro",
+            "title": "Chuyên nghiệp",
+            "desc": "Sơn phủ là khoa học sâu sắc kết hợp hóa học, vật liệu và mỹ học công nghiệp. Chúng tôi tập trung vào sơn gỗ — không tham lam, không phân tâm. Mỗi kỹ thuật viên có trung bình 12 năm kinh nghiệm phun sơn, từ phối màu, kỹ thuật phun đến hướng dẫn tại nhà máy khách hàng, mang lại đội ngũ dịch vụ chuyên môn hàng đầu ngành."
+          },
+          {
+            "key": "intl",
+            "title": "Quốc tế",
+            "desc": "Khởi nguồn Đài Loan, vững chắc Việt Nam, hướng ra thế giới. Chúng tôi cải tiến liên tục theo các tiêu chuẩn quốc tế ISO 9001, GREENGUARD GOLD, ISO 14064 — sản phẩm xuất khẩu sang hơn 75 nhà sản xuất nội thất đa quốc gia tại EU, Mỹ, Nhật, Hàn, Úc. Khác biệt ngôn ngữ, tiền tệ, pháp lý là chất dinh dưỡng, không phải rào cản."
+          },
+          {
+            "key": "strategy",
+            "title": "Chiến lược",
+            "desc": "Trong thời đại chạy theo lợi nhuận ngắn hạn, chúng tôi chọn con đường ngược lại — đầu tư 4% doanh thu hàng năm vào R&D, lập kế hoạch 10 năm cho thế hệ tiếp theo. Từ công thức Low-VOC, AI kiểm tra thông minh đến quy hoạch khu vực Đông Nam Á, mỗi bước đều phục vụ tầm nhìn 2035. Bền vững không phải khẩu hiệu, đó là lựa chọn chiến lược."
+          },
+          {
+            "key": "customer",
+            "title": "Khách hàng",
+            "desc": "Chúng tôi không chỉ bán sơn — chúng tôi là đối tác nâng cao tỷ lệ thành phẩm của khách hàng. Chuyên gia kỹ thuật vào nhà máy khách hỗ trợ tối ưu hóa quy trình, tư vấn kỹ thuật 24/7 trực tuyến, dịch vụ phối màu mẫu tức thời — tất cả đều có trong hợp tác. Thành công của khách hàng chính là thành công của chúng tôi."
+          },
+          {
+            "key": "quality",
+            "title": "Chất lượng",
+            "desc": "Từ thu mua nguyên liệu, R&D công thức, sản xuất đến kiểm nghiệm xuất hàng — mỗi công đoạn đều có tiêu chuẩn văn bản và kiểm tra bên thứ ba. Chúng tôi sử dụng nguyên liệu nhập khẩu từ Đức, Ý, Mỹ, Nhật — chất lượng sơn được quyết định từ gam bột đầu tiên. Sắc màu khách hàng cảm nhận đến từ sự kiên trì vô hình."
+          },
+          {
+            "key": "production",
+            "title": "Sản xuất",
+            "desc": "Hai nhà máy 18,400 ㎡ tổng diện tích, công suất 10,000 tấn/năm với quy trình linh hoạt — đồng thời sản xuất bốn dòng NC/PU/UV/AC. Chúng tôi không theo đuổi quy mô lớn nhất mà theo đuổi khả năng tùy biến linh hoạt nhất — đơn hàng 50 kg và 50 tấn đều giao với cùng một tiêu chuẩn chất lượng."
+          },
+          {
+            "key": "innovation",
+            "title": "Đổi mới",
+            "desc": "Đổi mới không phải khẩu hiệu, đó là văn hóa. Từ R&D sơn nước 2018, chứng nhận GREENGUARD GOLD 2024, đến hệ thống AI kiểm tra phun sơn đang phát triển — chúng tôi khuyến khích mọi nhân viên đề xuất cải tiến. Trung tâm R&D nhận hơn 200 đề xuất mỗi năm, tỷ lệ áp dụng trung bình 35% — vì thay đổi là chuẩn mực của ngành sơn."
+          }
+        ]
+      },
+      "video_section": {
+        "section_kicker": "Video",
+        "section_title": "Khám phá Mt.H"
+      },
+      "contact": {
+        "section_kicker": "Liên hệ",
+        "section_title": "Mạng lưới dịch vụ kỹ thuật toàn cầu",
+        "vn_hub": "Trung tâm sản xuất VN",
+        "global": "Văn phòng toàn cầu",
+        "form_name": "Họ tên",
+        "form_email": "Email",
+        "form_phone": "Điện thoại",
+        "form_company": "Công ty",
+        "form_message": "Nội dung yêu cầu",
+        "form_submit": "Gửi yêu cầu",
+        "offices": [
+          {
+            "tag": "Nhà máy chính VN",
+            "name": "Công ty TNHH Sơn He Huan Shan (Việt Nam)",
+            "addr": "Lô M6, Đường D4, KCN Nam Tân Uyên, P. Khánh Bình, Tân Uyên, Bình Dương",
+            "phone": "+84 274 3686850 / 3686851"
+          },
+          {
+            "tag": "Nhà máy 2 VN",
+            "name": "Công ty TNHH Lập Nguyên",
+            "addr": "Thửa 1293, Ấp Tân Hóa, Tân Vĩnh Hiệp, Tân Uyên, Bình Dương",
+            "phone": "+84 349 700 748 (Mai)"
+          },
+          {
+            "tag": "VP Đài Loan",
+            "name": "Văn phòng Đài Loan",
+            "addr": "Số 625, Đường Trung Sơn 3, Quận Đàm Tử, TP. Đài Trung",
+            "phone": "+886-4-2538-0349"
+          },
+          {
+            "tag": "VP Trung Quốc",
+            "name": "Văn phòng Thâm Quyến",
+            "addr": "Đường Trường Đề, KCN Yến Xuyên 2, Tùng Cương, Bảo An, Thâm Quyến, Quảng Đông",
+            "phone": "+86-136-0258-6154"
+          }
+        ],
+        "intro": "Từ hai nhà máy tại Việt Nam đến văn phòng đại diện tại Đài Loan và Thâm Quyến, Mt.H đã xây dựng mạng lưới dịch vụ kỹ thuật và chuỗi cung ứng hoàn chỉnh tại châu Á. Dù bạn muốn nhận mẫu, đặt lịch tham quan nhà máy, thảo luận hợp đồng cung cấp dài hạn, hay cần hỗ trợ kỹ thuật tại chỗ — mọi yêu cầu sẽ được đội ngũ chuyên môn phản hồi trong 1 ngày làm việc."
+      },
+      "footer": {
+        "tagline": "Chất lượng vững như sơn hà. Bảo vệ, không chỉ che phủ.",
+        "rights": "© 2026 Công ty TNHH Sơn He Huan Shan (Việt Nam) · Bản quyền"
+      }
+    },
+    "en": {
+      "lang_name": "English",
+      "nav": {
+        "home": "Home",
+        "about": "About",
+        "products": "Products",
+        "factories": "Factories",
+        "exhibitions": "Exhibitions",
+        "video": "Video",
+        "contact": "Contact",
+        "lang": "Language",
+        "vision": "Vision"
+      },
+      "hero": {
+        "kicker": "Since 1983 · Rooted in Vietnam · Mt.H Paints",
+        "title_line1": "Quality",
+        "title_line2": "as steady as a mountain.",
+        "subtitle": "Four decades of coating craft. From raw-material maker to a full-spectrum spray solutions partner for premium wood furniture. To protect — never just to cover — is our promise.",
+        "cta_primary": "Meet Mt.H",
+        "cta_secondary": "Contact sales"
+      },
+      "stats": [
+        {
+          "num": "1983",
+          "label": "Founded in Nantou, Taiwan"
+        },
+        {
+          "num": "18,400㎡",
+          "label": "Combined facility area"
+        },
+        {
+          "num": "10,000 t",
+          "label": "Annual capacity"
+        },
+        {
+          "num": "75+",
+          "label": "Recurring clients"
+        }
+      ],
+      "about": {
+        "section_kicker": "About Mt.H",
+        "section_title": "A sustainable expedition.",
+        "body": "He Huan Shan was founded in 1983 in Nantou, Taiwan. From Shenzhen in the 1990s to Vietnam in 2013, our journey has been one of sustainable expansion. We believe paint is protection, not concealment. Originating in toy coatings, we entered water-based R&D in 2018 and earned GREENGUARD GOLD certification in 2024.",
+        "gm_title": "From the General Manager",
+        "gm_name": "CHEN HE YANG",
+        "gm_role": "General Manager | He Huan Shan Paints (Vietnam) Co., Ltd",
+        "gm_quote": "Customers no longer need just paint in a bucket — they need a complete system that solves production pain points, lifts yield rates and meets international environmental standards.",
+        "intro": "From Nantou (Taiwan) to Shenzhen for the China market, then rooted in Vietnam to build our Southeast Asian manufacturing hub — for over four decades He Huan Shan has stood by three principles: raw-material quality above all, in-house technical R&D, and standing shoulder-to-shoulder with our customers. In 2017 we launched the Mt.H brand and a dedicated water-based coatings division, uniting \"environmental friendliness\" with \"industrial quality\" for the first time. Today Mt.H serves 75+ multinational furniture manufacturers, exporting to the EU, US, Japan, Korea and Australia. Every drum carries the promise: protect, never just cover."
+      },
+      "timeline": [
+        {
+          "year": "1983",
+          "title": "Founded in Nantou",
+          "desc": "He Huan Shan begins in Nantou, Taiwan."
+        },
+        {
+          "year": "1993",
+          "title": "Enters China",
+          "desc": "Manufacturing plant in Songgang, Shenzhen."
+        },
+        {
+          "year": "2013",
+          "title": "Roots in Vietnam",
+          "desc": "Main plant in Nam Tan Uyen IP, Binh Duong."
+        },
+        {
+          "year": "2017",
+          "title": "Mt.H is born",
+          "desc": "Mt.H brand launched, water-based BU established."
+        },
+        {
+          "year": "2018",
+          "title": "Water-based R&D",
+          "desc": "Full commitment to water-based paint research."
+        },
+        {
+          "year": "2024",
+          "title": "GREENGUARD GOLD",
+          "desc": "Certified for indoor air quality."
+        },
+        {
+          "year": "2026",
+          "title": "Full transformation",
+          "desc": "From manufacturer to full-spectrum solutions provider."
+        }
+      ],
+      "products": {
+        "section_kicker": "Product lines",
+        "section_title": "Spray coatings for wood furniture.",
+        "p1_title": "Eco-Friendly Water-based",
+        "p1_subtitle": "Low-VOC, GOLD certified",
+        "p1_desc": "Trusted by China's premium hospitality & residential furniture makers for over a decade. Low-VOC, technically leading, GREENGUARD GOLD.",
+        "p1_tags": [
+          "Low VOC",
+          "GREENGUARD GOLD",
+          "Premium furniture"
+        ],
+        "p2_title": "Non-toxic Oil-based",
+        "p2_subtitle": "Classic & American craftsmanship",
+        "p2_desc": "40 years of expertise in antique and American-style finishes. Exporting to EU, US, Japan, Korea, Australia with superior color value and film build.",
+        "p2_tags": [
+          "NC / PU / AC",
+          "Antique / American",
+          "High coverage"
+        ],
+        "series": [
+          {
+            "name": "NC",
+            "desc": "Nitrocellulose — fast dry, easy repair"
+          },
+          {
+            "name": "PU",
+            "desc": "Polyurethane — durable, rich film"
+          },
+          {
+            "name": "UV",
+            "desc": "UV-cure — high efficiency, low emission"
+          },
+          {
+            "name": "AC",
+            "desc": "Acrylic — weather-resistant, no yellowing"
+          },
+          {
+            "name": "Color paints",
+            "desc": "Custom colors, stable"
+          },
+          {
+            "name": "Primer / Topcoat",
+            "desc": "Complete system"
+          }
+        ],
+        "intro": "Mt.H focuses on spray-coating solutions for wood furniture. Whether for premium hotel furniture, modern residential woodwork, export-grade classical pieces, or child-safe furniture, we offer complete coverage through two core product lines — eco-friendly water-based coatings and non-toxic oil-based coatings. Every formula passes ISO 9001 QA, third-party environmental testing, and live production-line trials before shipping. We don't just sell paint — we deliver complete solutions including primer/topcoat system pairing, color matching service, on-site spray guidance, and after-sales technical support."
+      },
+      "transformation": {
+        "section_kicker": "10-Year Roadmap",
+        "section_title": "Technology-led. Green by design.",
+        "phases": [
+          {
+            "code": "Phase 01",
+            "year": "2026 — 2028",
+            "title": "Green Benchmark",
+            "tagline": "Quality, defined by environment",
+            "items": [
+              "All water-based products below 50 g/L VOC, full GREENGUARD GOLD certification",
+              "Train 3 engineers as ISO 14064-1 Lead Verifiers (by end of 2026)",
+              "Launch customer carbon footprint reporting service, supporting EU CBAM compliance",
+              "Embed technical experts at 5 key customer plants — re-engineer spray lines, cut waste 15-20%",
+              "Build first fully water-based automated spray demo line with Vietnam Timber Association"
+            ]
+          },
+          {
+            "code": "Phase 02",
+            "year": "2029 — 2031",
+            "title": "Smart Transformation",
+            "tagline": "Efficiency, defined by digital",
+            "items": [
+              "Deploy AI vision system to detect grain defects, lift color consistency by 30%",
+              "Launch the \"Mt.H Spray Academy\" — train 500 professional technicians in 3 years",
+              "Roll out customer digital platform: online ordering, formula tracking, real-time tech docs",
+              "Robot-arm spray line at Plant 2 (Lap Nguyen) — capacity +40%, waste -25%",
+              "Sign 3-year cloud tech-service contracts with top 3 Vietnamese furniture makers"
+            ]
+          },
+          {
+            "code": "Phase 03",
+            "year": "2032 — 2035",
+            "title": "Ecosystem Leadership",
+            "tagline": "Regional prosperity · Sustainable ecology",
+            "items": [
+              "Establish SEA R&D Center — invest 4% of annual revenue in tropical-climate coatings",
+              "Open subsidiaries in Myanmar, Cambodia and Thailand with complete distribution networks",
+              "Launch \"100% Packaging Recycling\" — partner with Vietnamese recyclers for drum returns",
+              "Introduce architectural paint brand — expand from B2B into B2C consumer market",
+              "Build a 1,500 ㎡ Experience Center and Spray Lab in Ho Chi Minh City"
+            ]
+          }
+        ],
+        "intro": "Over the next decade, Mt.H will transform from a \"paint manufacturer\" into a \"coating technology solutions provider.\" Our roadmap moves in three phases: first establishing green benchmarks (2026-2028), then driving smart transformation (2029-2031), finally becoming the leader of the Southeast Asian coatings ecosystem (2032-2035). Each phase has concrete KPIs, clear timelines, measurable customer value. This is not marketing rhetoric — it is our long-term commitment to customers, employees, and the environment of the next generation."
+      },
+      "factories": {
+        "section_kicker": "Manufacturing",
+        "section_title": "Two facilities. One discipline.",
+        "headers": [
+          "Item",
+          "Main · He Huan Shan VN",
+          "Plant 2 · Lap Nguyen"
+        ],
+        "rows": [
+          [
+            "Location",
+            "D4 St., Nam Tan Uyen IP, Binh Duong",
+            "Tan Phuoc Khanh, Binh Duong"
+          ],
+          [
+            "Land area",
+            "12,400 ㎡",
+            "6,000 ㎡"
+          ],
+          [
+            "Built area",
+            "9,000 ㎡",
+            "4,000 ㎡"
+          ],
+          [
+            "Annual revenue",
+            "USD 14 M",
+            "USD 3.6 M"
+          ],
+          [
+            "Annual output",
+            "8,750 t",
+            "2,100 t"
+          ],
+          [
+            "Core products",
+            "NC / PU / UV / AC wood coatings",
+            "Water-based · Architectural · Home"
+          ]
+        ],
+        "intro": "Our two manufacturing sites in Binh Duong Province, Vietnam — the main He Huan Shan (Vietnam) plant and the second Lap Nguyen plant — form a complete coating production matrix. The main plant focuses on NC, PU, UV, AC high-performance wood coatings with 8,750 tonnes annual capacity; the second plant concentrates on water-based, architectural and household products with 2,100 tonnes annual capacity. Clear division and complementary processes let us serve both bulk orders at scale and small-batch customization with agility. Combined built-up area 13,000 ㎡ and land area 18,400 ㎡ — one of the few suppliers in Vietnam offering water-based and oil-based, automated and manual, standardized and customized — all in one."
+      },
+      "exhibitions": {
+        "section_kicker": "Exhibition record",
+        "section_title": "On the international stage.",
+        "items": [
+          {
+            "date": "2024.03",
+            "name": "VIFA EXPO",
+            "place": "SECC, Ho Chi Minh City",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2024.08",
+            "name": "VIFA ASEAN",
+            "place": "SECC, Ho Chi Minh City",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2025.03",
+            "name": "VIETBUILD",
+            "place": "Hanoi",
+            "tag": "VIETBUILD"
+          }
+        ],
+        "intro": "Exhibitions are not just product displays — they are the critical moment for face-to-face dialogue with global furniture makers. Mt.H continuously participates in Vietnam's three most influential trade shows — VIFA EXPO, VIFA ASEAN and VIETBUILD — presenting the latest water-based coating technology, color trends, and environmental certification progress to buyers and designers from the EU, US, Japan, Korea, China and Southeast Asia. We do more than \"set up a booth\" — we prepare technical presentations, on-site color trials, and sample formula consultation, so every visitor leaves with a tangible collaboration possibility."
+      },
+      "values": {
+        "section_kicker": "Core values",
+        "section_title": "Ethics. Expertise. International.",
+        "items": [
+          {
+            "key": "ethics",
+            "title": "Ethics",
+            "desc": "We run this company by the highest professional ethics — every drum of paint, every shipment, every quotation built on honesty and transparency. Safety is always first; environmental responsibility is not compliance but commitment. Only businesses that take care of employees, customers and the land go the distance."
+          },
+          {
+            "key": "pro",
+            "title": "Expertise",
+            "desc": "Coatings is a deep discipline combining chemistry, material science and industrial craft. We focus on wood-furniture coatings — no spreading thin, no distractions. Each technical specialist averages 12+ years in spray coatings, from color matching to on-site customer support, giving us the most complete professional service team in the industry."
+          },
+          {
+            "key": "intl",
+            "title": "International",
+            "desc": "Born in Taiwan, rooted in Vietnam, looking at the world. We evolve by international standards — ISO 9001, GREENGUARD GOLD, ISO 14064 — exporting to 75+ multinational furniture makers across EU, US, Japan, Korea, Australia. Language, currency and regulatory differences are nourishment, not barriers, for serving global clients."
+          },
+          {
+            "key": "strategy",
+            "title": "Strategy",
+            "desc": "In an era chasing short-term performance, we take the opposite path — investing 4% of annual revenue in R&D, planning the next decade with a clear roadmap. From low-VOC formulas to AI defect detection to SEA regional expansion, every step serves the 2035 vision. Sustainability is not a slogan; it is a strategic choice."
+          },
+          {
+            "key": "customer",
+            "title": "Customer",
+            "desc": "We do not just sell paint — we partner on yield. Technical specialists embed in customer plants to optimize processes; live 24/7 technical consultation; instant on-demand color matching — all included in the partnership. Customer success is our success — there is no second definition."
+          },
+          {
+            "key": "quality",
+            "title": "Quality",
+            "desc": "From raw-material sourcing, formula R&D, manufacturing to outbound inspection — every step has documented standards and third-party audit. We insist on imports from Germany, Italy, US and Japan for primary materials — paint quality is decided from the first gram of pigment. The color customers feel comes from the persistence they cannot see."
+          },
+          {
+            "key": "production",
+            "title": "Production",
+            "desc": "Two plants totaling 18,400 ㎡, 10,000 tonnes annual capacity, flexible process running NC/PU/UV/AC parallel lines. We don't chase the largest scale — we chase the most agile customization. A 50-kg small batch and a 50-tonne bulk order ship with the same quality standard."
+          },
+          {
+            "key": "innovation",
+            "title": "Innovation",
+            "desc": "Innovation is not a slogan — it is culture. From water-based R&D in 2018, to GREENGUARD GOLD in 2024, to the AI spray-inspection system in development — we encourage every employee to propose improvements. The R&D center receives 200+ proposals annually with a 35% adoption rate, because change is the only constant in coatings."
+          }
+        ]
+      },
+      "video_section": {
+        "section_kicker": "Watch",
+        "section_title": "See Mt.H in motion."
+      },
+      "contact": {
+        "section_kicker": "Contact",
+        "section_title": "Global service network.",
+        "vn_hub": "Vietnam manufacturing hub",
+        "global": "Global offices",
+        "form_name": "Your name",
+        "form_email": "Email",
+        "form_phone": "Phone",
+        "form_company": "Company",
+        "form_message": "How can we help?",
+        "form_submit": "Send inquiry",
+        "offices": [
+          {
+            "tag": "VN Main",
+            "name": "He Huan Shan Paints (Vietnam) Co., Ltd",
+            "addr": "Lot M6, D4 St., Nam Tan Uyen IP, Khanh Binh Ward, Tan Uyen, Binh Duong",
+            "phone": "+84 274 3686850 / 3686851"
+          },
+          {
+            "tag": "VN Plant 2",
+            "name": "Lap Nguyen Co., Ltd",
+            "addr": "Lot 1293, Tan Hoa, Tan Vinh Hiep, Tan Uyen, Binh Duong",
+            "phone": "+84 349 700 748 (Mai)"
+          },
+          {
+            "tag": "Taiwan",
+            "name": "Taiwan Office",
+            "addr": "No. 625, Sec. 3, Zhongshan Rd., Tanzi, Taichung",
+            "phone": "+886-4-2538-0349"
+          },
+          {
+            "tag": "China",
+            "name": "Shenzhen Office",
+            "addr": "Changdi Rd, Yanchuan 2nd IZ, Songgang St., Bao'an, Shenzhen",
+            "phone": "+86-136-0258-6154"
+          }
+        ],
+        "intro": "From our two Vietnam plants to representative offices in Taiwan and Shenzhen, Mt.H has built a complete technical-service and supply-chain network across Asia. Whether you want samples, want to schedule a plant visit, want to discuss long-term supply contracts, or need on-site technical support — every inquiry receives a response from our professional team within one business day."
+      },
+      "footer": {
+        "tagline": "Quality as steady as a mountain. Protect, never just cover.",
+        "rights": "© 2026 He Huan Shan Paints (Vietnam) Co., Ltd · All rights reserved"
+      }
+    },
+    "ja": {
+      "lang_name": "日本語",
+      "nav": {
+        "home": "ホーム",
+        "about": "私たちについて",
+        "products": "製品",
+        "factories": "工場",
+        "exhibitions": "展示会",
+        "video": "動画",
+        "contact": "お問い合わせ",
+        "lang": "言語",
+        "vision": "企業ビジョン"
+      },
+      "hero": {
+        "kicker": "1983 年創業 · ベトナムに根を張る · Mt.H Paints",
+        "title_line1": "品質",
+        "title_line2": "山のように揺るがず。",
+        "subtitle": "四十年の塗装工芸。原料メーカーから、木製家具向け噴霧塗装ソリューションパートナーへ。覆うためでなく守るために——それが私たちの約束です。",
+        "cta_primary": "Mt.H について",
+        "cta_secondary": "営業へ連絡"
+      },
+      "stats": [
+        {
+          "num": "1983",
+          "label": "台湾南投にて創業"
+        },
+        {
+          "num": "18,400㎡",
+          "label": "二工場合計面積"
+        },
+        {
+          "num": "10,000 t",
+          "label": "年間生産能力"
+        },
+        {
+          "num": "75+",
+          "label": "継続取引先"
+        }
+      ],
+      "about": {
+        "section_kicker": "Mt.H について",
+        "section_title": "持続可能な遠征",
+        "body": "1983 年、台湾南投にて創業。1990 年代の深圳進出、2013 年のベトナム展開、いずれも持続可能な発展のための遠征でした。塗料は『覆う』ためでなく『守る』ため。2018 年に水性塗料の研究開発に注力し、2024 年に GREENGUARD GOLD を取得しました。",
+        "gm_title": "総経理メッセージ",
+        "gm_name": "CHEN HE YANG",
+        "gm_role": "総経理 | 合歡山塗料(ベトナム)有限公司",
+        "gm_quote": "お客様が必要としているのは缶詰の塗料ではなく、生産の課題を解決し、歩留まりを上げ、国際環境基準に適合する完全なシステムです。",
+        "intro": "台湾南投で創業、深圳に工場を構え中国市場を開拓、そしてベトナムに根を下ろし東南アジアの製造拠点を築く——四十年以上にわたり、合歡山塗料は三つの原則を堅持してきました：原料品質第一、技術の自社開発、顧客との並走。2017 年に Mt.H ブランドを立ち上げ水性塗料事業部を開設、「環境配慮」と「工業品質」を初めて統合しました。現在 Mt.H は 75 社以上の多国籍家具メーカーに納入、欧米日韓豪へ輸出。一缶一缶に「覆うのではなく守る」という約束を込めています。"
+      },
+      "timeline": [
+        {
+          "year": "1983",
+          "title": "南投で創業",
+          "desc": "台湾南投で合歡山塗料が誕生。"
+        },
+        {
+          "year": "1993",
+          "title": "中国進出",
+          "desc": "深圳松岡に製造拠点。"
+        },
+        {
+          "year": "2013",
+          "title": "ベトナム展開",
+          "desc": "ビンズオン省に主工場設立。"
+        },
+        {
+          "year": "2017",
+          "title": "Mt.H ブランド",
+          "desc": "Mt.H 誕生、水性事業部設立。"
+        },
+        {
+          "year": "2018",
+          "title": "水性塗料 R&D",
+          "desc": "水性塗料の研究開発を本格化。"
+        },
+        {
+          "year": "2024",
+          "title": "GREENGUARD GOLD",
+          "desc": "室内空気品質認証取得。"
+        },
+        {
+          "year": "2026",
+          "title": "全面転換",
+          "desc": "ソリューションプロバイダーへ進化。"
+        }
+      ],
+      "products": {
+        "section_kicker": "製品ライン",
+        "section_title": "木製家具のための噴霧塗装ソリューション",
+        "p1_title": "環境配慮型水性塗料",
+        "p1_subtitle": "Eco-Friendly Water-based",
+        "p1_desc": "中国ハイエンド家具市場で 10 年以上の実績。低 VOC、GREENGUARD GOLD 認証取得。",
+        "p1_tags": [
+          "低 VOC",
+          "GOLD 認証",
+          "高級家具"
+        ],
+        "p2_title": "無毒油性塗料",
+        "p2_subtitle": "Classic & American",
+        "p2_desc": "40 年の塗装工芸技術。欧米日韓豪へ輸出、優れた塗膜品質。",
+        "p2_tags": [
+          "NC / PU / AC",
+          "古典 / 米式",
+          "高被覆"
+        ],
+        "series": [
+          {
+            "name": "NC",
+            "desc": "ニトロセルロース"
+          },
+          {
+            "name": "PU",
+            "desc": "ポリウレタン"
+          },
+          {
+            "name": "UV",
+            "desc": "UV 硬化"
+          },
+          {
+            "name": "AC",
+            "desc": "アクリル"
+          },
+          {
+            "name": "カラー塗料",
+            "desc": "カスタム調色"
+          },
+          {
+            "name": "下塗 / 上塗",
+            "desc": "システム提案"
+          }
+        ],
+        "intro": "Mt.H は木製家具向け噴霧塗装ソリューションに専念しています。高級ホテル家具、現代住宅木工、輸出向け古典家具、児童向け安全家具——すべてを二つの主力製品ライン、環境配慮型水性塗料と無毒油性塗料でカバーします。すべての配合は ISO 9001 品質管理、第三者環境試験、生産ライン実機検証を経て市場投入されます。私たちは塗料を売るだけでなく、下塗 / 上塗システム提案、調色サービス、現場噴霧指導、アフターサービスを含む総合ソリューションを提供します。"
+      },
+      "transformation": {
+        "section_kicker": "10 年戦略",
+        "section_title": "技術主導 · 緑の永続",
+        "phases": [
+          {
+            "code": "Phase 01",
+            "year": "2026 — 2028",
+            "title": "グリーン基準期",
+            "tagline": "環境が品質を定義",
+            "items": [
+              "水性塗料全製品を 50 g/L 以下の VOC、GREENGUARD GOLD 認証取得",
+              "ISO 14064-1 主任審査員資格取得者 3 名育成（2026 年内）",
+              "顧客向けカーボンフットプリント報告サービス開始、EU CBAM 対応支援",
+              "主要 5 社の顧客工場に技術者常駐、塗装ライン再設計で損失 15-20% 削減",
+              "ベトナム木材協会と全水性自動噴霧デモラインを共同構築"
+            ]
+          },
+          {
+            "code": "Phase 02",
+            "year": "2029 — 2031",
+            "title": "スマート転換期",
+            "tagline": "デジタルが効率を定義",
+            "items": [
+              "AI 視覚検査システム導入、木目欠陥検出、色一致性 30% 向上",
+              "「Mt.H 噴霧アカデミー」開設、3 年で 500 名の専門技術者育成",
+              "顧客向けデジタルプラットフォーム：オンライン注文、配合追跡、技術文書リアルタイム",
+              "第二工場（立源）にロボットアーム噴霧ライン導入、生産能力 +40%、損失 -25%",
+              "ベトナム家具大手 3 社と 3 年クラウド技術サービス契約"
+            ]
+          },
+          {
+            "code": "Phase 03",
+            "year": "2032 — 2035",
+            "title": "エコシステムリーダー期",
+            "tagline": "地域共栄 · 持続可能なエコ",
+            "items": [
+              "東南アジア R&D センター設立、年商 4% を熱帯気候塗料に投資",
+              "ミャンマー・カンボジア・タイに子会社、販売網構築",
+              "「100% 包装リサイクル計画」開始、ベトナム業者と空缶処理連携",
+              "建築塗料ブランド発表、B2B から B2C へ拡大",
+              "ホーチミン市に 1,500 ㎡ 体験センター + 噴霧ラボ建設"
+            ]
+          }
+        ],
+        "intro": "今後十年で、Mt.H は「塗料メーカー」から「塗料テクノロジーソリューションプロバイダー」へと全面的に変貌します。転換ロードマップは三段階で推進：まずグリーン基準確立（2026-2028）、次にスマート転換（2029-2031）、最後に東南アジア塗料エコシステムのリーダー（2032-2035）。各段階に具体的 KPI、明確なタイムライン、測定可能な顧客価値があります。これは販促文句ではなく、顧客、従業員、次世代環境への長期的約束です。"
+      },
+      "factories": {
+        "section_kicker": "生産拠点",
+        "section_title": "二工場 · 工程分業",
+        "headers": [
+          "項目",
+          "主工場 · 合歡山塗料 VN",
+          "二工場 · 立源"
+        ],
+        "rows": [
+          [
+            "所在地",
+            "ビンズオン省 D4 路",
+            "ビンズオン省 新福慶"
+          ],
+          [
+            "敷地面積",
+            "12,400 ㎡",
+            "6,000 ㎡"
+          ],
+          [
+            "建築面積",
+            "9,000 ㎡",
+            "4,000 ㎡"
+          ],
+          [
+            "年商",
+            "USD 14 M",
+            "USD 3.6 M"
+          ],
+          [
+            "年産",
+            "8,750 t",
+            "2,100 t"
+          ],
+          [
+            "主要製品",
+            "NC / PU / UV / AC 木器塗料",
+            "水性 · 建築 · 家庭用"
+          ]
+        ],
+        "intro": "ベトナム・ビンズオン省の二つの生産拠点——主工場合歡山塗料 (ベトナム) と二工場立源——が完全な塗料生産マトリックスを構成します。主工場は NC、PU、UV、AC など高機能木器塗料に特化、年産 8,750 トン；二工場は水性塗料、建築塗料、家庭用品に集中、年産 2,100 トン。両工場の役割分担と工程補完により、大口受注の規模化にも、小ロットカスタマイズの精緻な注文にも対応します。総建築面積 13,000 ㎡、総敷地 18,400 ㎡——水性と油性、自動と手動、標準とカスタムを同時に提供できる、ベトナム木器塗料業界では数少ないサプライヤーです。"
+      },
+      "exhibitions": {
+        "section_kicker": "出展実績",
+        "section_title": "国際舞台へ",
+        "items": [
+          {
+            "date": "2024.03",
+            "name": "VIFA EXPO",
+            "place": "SECC, ホーチミン",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2024.08",
+            "name": "VIFA ASEAN",
+            "place": "SECC, ホーチミン",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2025.03",
+            "name": "VIETBUILD",
+            "place": "ハノイ",
+            "tag": "VIETBUILD"
+          }
+        ],
+        "intro": "出展は単なる製品展示ではなく、世界中の家具メーカーと対面で対話する重要な瞬間です。Mt.H はベトナムで最も影響力のある三大展示会——VIFA EXPO、VIFA ASEAN、VIETBUILD——に継続出展し、欧米、日韓、中国、東南アジアからのバイヤーやデザイナーに最新の水性塗料技術、配色トレンド、環境認証の進捗を紹介しています。毎回の出展で「ブース設営」だけでなく、技術プレゼン、顧客試色エリア、サンプル配合相談を準備し、来訪者一人ひとりが具体的な協業可能性を持ち帰れるようにしています。"
+      },
+      "values": {
+        "section_kicker": "企業理念",
+        "section_title": "倫理 · 専門 · 国際",
+        "items": [
+          {
+            "key": "ethics",
+            "title": "職業倫理",
+            "desc": "最高水準の職業倫理で経営しています——一缶の塗料、一回の出荷、一枚の見積書、すべて誠実と透明性が前提です。安全は常に最優先、環境保護は法令遵守ではなく約束です。従業員、顧客、土地に責任を持つ企業のみが長く続きます。"
+          },
+          {
+            "key": "pro",
+            "title": "専門性",
+            "desc": "塗料は化学・材料科学・工芸美学を結合する奥深い学問です。木工塗料の核心技術に集中し、欲張らず、気を散らさない。技術者は平均 12 年以上の経験、調色から噴霧手法、顧客現場指導まで、業界で最も充実した専門サービスチームを提供します。"
+          },
+          {
+            "key": "intl",
+            "title": "国際",
+            "desc": "台湾発、ベトナム根、世界視野。ISO 9001、GREENGUARD GOLD、ISO 14064 の国際基準で進化し続け、欧米日韓豪の 75 社超の多国籍家具メーカーへ輸出。言語、通貨、規制の違いは障壁ではなく、グローバル顧客への滋養です。"
+          },
+          {
+            "key": "strategy",
+            "title": "戦略",
+            "desc": "短期業績を追う時代に、私たちは逆を選びます——年商 4% を R&D に投資し、10 年計画で次世代を設計。低 VOC 配合、AI 検査、東南アジア展開、すべての一歩が 2035 年ビジョンのため。持続可能性はスローガンではなく、戦略選択です。"
+          },
+          {
+            "key": "customer",
+            "title": "顧客",
+            "desc": "塗料を売るだけでなく、顧客の歩留まりのパートナーです。技術者の常駐、24 時間オンライン技術相談、即時調色サービス——すべて取引に含まれます。顧客の成功が私たちの成功——他に定義はありません。"
+          },
+          {
+            "key": "quality",
+            "title": "品質",
+            "desc": "原料調達、配合 R&D、製造、出荷検査——すべての工程に文書化基準と第三者監査。ドイツ、イタリア、米国、日本からの輸入主原料にこだわります——塗料品質は最初の 1 グラムで決まる。顧客が感じる色彩は、見えない努力の結晶です。"
+          },
+          {
+            "key": "production",
+            "title": "生産",
+            "desc": "二工場合計 18,400 ㎡、年産 10,000 トンの柔軟な製程、NC/PU/UV/AC 並行生産。最大規模ではなく、最も柔軟なカスタマイズ能力を追求します——50 kg の小ロットと 50 トンの大口、同じ品質で出荷します。"
+          },
+          {
+            "key": "innovation",
+            "title": "革新",
+            "desc": "革新はスローガンではなく文化です。2018 年の水性塗料 R&D、2024 年の GREENGUARD GOLD 認証、開発中の AI 噴霧検査システム——全社員に改善提案を奨励します。R&D センターは年 200 件超の提案を受け、平均採用率 35%——変化こそ塗料業界の常です。"
+          }
+        ]
+      },
+      "video_section": {
+        "section_kicker": "動画",
+        "section_title": "Mt.H を見る"
+      },
+      "contact": {
+        "section_kicker": "お問い合わせ",
+        "section_title": "グローバル技術サービスネットワーク",
+        "vn_hub": "ベトナム生産拠点",
+        "global": "海外事務所",
+        "form_name": "お名前",
+        "form_email": "メール",
+        "form_phone": "電話",
+        "form_company": "会社名",
+        "form_message": "ご相談内容",
+        "form_submit": "送信",
+        "offices": [
+          {
+            "tag": "VN 主工場",
+            "name": "合歡山塗料(ベトナム)有限公司",
+            "addr": "Lot M6, D4 St., Nam Tan Uyen IP, Binh Duong",
+            "phone": "+84 274 3686850"
+          },
+          {
+            "tag": "VN 二工場",
+            "name": "立源有限公司",
+            "addr": "Tan Phuoc Khanh, Binh Duong",
+            "phone": "+84 349 700 748"
+          },
+          {
+            "tag": "台湾",
+            "name": "台湾事務所",
+            "addr": "台中市潭子区中山路三段625号",
+            "phone": "+886-4-2538-0349"
+          },
+          {
+            "tag": "中国",
+            "name": "深圳事務所",
+            "addr": "広東省深圳市宝安区松崗街道燕川第二工業区",
+            "phone": "+86-136-0258-6154"
+          }
+        ],
+        "intro": "ベトナムの二工場から、台湾・深圳の事務所まで、Mt.H はアジアに完全な技術サービスとサプライチェーンネットワークを構築しています。サンプル取得、工場見学予約、長期供給契約の協議、現場技術指導——どのようなお問い合わせも、専門チームが 1 営業日以内にご回答いたします。"
+      },
+      "footer": {
+        "tagline": "品質、山のように揺るがず。覆うのではなく守る。",
+        "rights": "© 2026 合歡山塗料(ベトナム)有限公司"
+      }
+    },
+    "ko": {
+      "lang_name": "한국어",
+      "nav": {
+        "home": "홈",
+        "about": "회사 소개",
+        "products": "제품",
+        "factories": "생산기지",
+        "exhibitions": "전시회",
+        "video": "영상",
+        "contact": "연락처",
+        "lang": "언어",
+        "vision": "기업 비전"
+      },
+      "hero": {
+        "kicker": "1983 설립 · 베트남에 뿌리내림 · Mt.H Paints",
+        "title_line1": "품질",
+        "title_line2": "산처럼 흔들림 없이.",
+        "subtitle": "40년의 도장 공예. 원료 제조사에서 목재 가구 전용 스프레이 솔루션 파트너로. 덮는 것이 아닌, 보호하는 것 — 그것이 약속입니다.",
+        "cta_primary": "Mt.H 소개",
+        "cta_secondary": "영업 문의"
+      },
+      "stats": [
+        {
+          "num": "1983",
+          "label": "대만 난터우 설립"
+        },
+        {
+          "num": "18,400㎡",
+          "label": "양 공장 합계"
+        },
+        {
+          "num": "10,000 t",
+          "label": "연간 생산능력"
+        },
+        {
+          "num": "75+",
+          "label": "정기 거래처"
+        }
+      ],
+      "about": {
+        "section_kicker": "Mt.H 소개",
+        "section_title": "지속가능한 원정",
+        "body": "1983년 대만 난터우에서 시작. 1990년대 선전, 2013년 베트남 진출까지 모두 지속가능 발전을 위한 원정이었습니다. 도료는 '덮음'이 아닌 '보호'입니다. 2018년 수성 도료 R&D, 2024년 GREENGUARD GOLD 인증 획득.",
+        "gm_title": "대표 메시지",
+        "gm_name": "CHEN HE YANG",
+        "gm_role": "총괄 책임자 | 합환산 도료(베트남)",
+        "gm_quote": "고객이 필요로 하는 것은 통에 담긴 도료가 아니라, 생산 과제를 해결하고 수율을 높이며 국제 환경 기준에 부합하는 완전한 시스템입니다.",
+        "intro": "대만 난터우에서 시작해 선전에 공장을 세워 중국 시장에 진출하고, 베트남에 뿌리내려 동남아 제조 허브를 구축한 합환산 도료는 40여 년간 세 가지 원칙을 고수해왔습니다: 원료 품질 최우선, 자체 R&D, 고객과의 동행. 2017년 Mt.H 브랜드를 출시하고 수성 도료 사업부를 설립하여 \"환경 친화\"와 \"산업 품질\"을 처음으로 결합했습니다. 오늘날 Mt.H는 75개 이상의 다국적 가구 제조사에 납품하며, 유럽, 미국, 일본, 한국, 호주로 수출됩니다."
+      },
+      "timeline": [
+        {
+          "year": "1983",
+          "title": "난터우 설립",
+          "desc": "대만 난터우에서 시작."
+        },
+        {
+          "year": "1993",
+          "title": "중국 진출",
+          "desc": "선전 송강에 제조 공장."
+        },
+        {
+          "year": "2013",
+          "title": "베트남 진출",
+          "desc": "빈즈엉 주공장 설립."
+        },
+        {
+          "year": "2017",
+          "title": "Mt.H 출시",
+          "desc": "Mt.H 브랜드 출범."
+        },
+        {
+          "year": "2018",
+          "title": "수성 도료 R&D",
+          "desc": "수성 도료 연구개발 본격화."
+        },
+        {
+          "year": "2024",
+          "title": "GREENGUARD GOLD",
+          "desc": "실내공기품질 인증 획득."
+        },
+        {
+          "year": "2026",
+          "title": "전면 전환",
+          "desc": "솔루션 제공자로 도약."
+        }
+      ],
+      "products": {
+        "section_kicker": "제품군",
+        "section_title": "목재 가구를 위한 스프레이 도장 솔루션",
+        "p1_title": "친환경 수성 도료",
+        "p1_subtitle": "Eco-Friendly Water-based",
+        "p1_desc": "중국 프리미엄 가구 시장에서 10년 이상 검증. 저 VOC, GREENGUARD GOLD.",
+        "p1_tags": [
+          "저 VOC",
+          "GOLD 인증",
+          "프리미엄"
+        ],
+        "p2_title": "무독성 유성 도료",
+        "p2_subtitle": "Classic & American",
+        "p2_desc": "40년 도장 공예 노하우. 유럽·미국·일본·한국·호주 수출.",
+        "p2_tags": [
+          "NC / PU / AC",
+          "클래식·미국식",
+          "고피복력"
+        ],
+        "series": [
+          {
+            "name": "NC",
+            "desc": "니트로셀룰로오스"
+          },
+          {
+            "name": "PU",
+            "desc": "폴리우레탄"
+          },
+          {
+            "name": "UV",
+            "desc": "UV 경화"
+          },
+          {
+            "name": "AC",
+            "desc": "아크릴"
+          },
+          {
+            "name": "컬러 도료",
+            "desc": "맞춤 조색"
+          },
+          {
+            "name": "하도 / 상도",
+            "desc": "시스템 솔루션"
+          }
+        ],
+        "intro": "Mt.H는 목재 가구 스프레이 도장 솔루션에 집중합니다. 프리미엄 호텔 가구, 현대 주거 목공, 수출용 고전 가구, 어린이 안전 가구 등 두 가지 핵심 제품군 — 친환경 수성 도료와 무독성 유성 도료 — 으로 완벽하게 커버합니다. 모든 배합은 ISO 9001 QA, 제3자 환경 시험, 실제 생산 라인 테스트를 거쳐 출시됩니다. 우리는 단순히 도료를 파는 것이 아니라 하도/상도 시스템 매칭, 조색 서비스, 현장 도장 지도, 사후 기술 지원을 포함한 종합 솔루션을 제공합니다."
+      },
+      "transformation": {
+        "section_kicker": "10년 로드맵",
+        "section_title": "기술 선도 · 친환경 지속",
+        "phases": [
+          {
+            "code": "Phase 01",
+            "year": "2026 — 2028",
+            "title": "그린 벤치마크",
+            "tagline": "환경이 품질을 정의",
+            "items": [
+              "수성 도료 전 제품 VOC 50 g/L 이하, GREENGUARD GOLD 인증 완료",
+              "ISO 14064-1 책임 검증인 3명 양성(2026년 내)",
+              "고객 탄소발자국 보고 서비스 출시, EU CBAM 대응 지원",
+              "주요 고객 5개사 공장에 기술전문가 상주, 도장 라인 재설계로 손실 15-20% 감소",
+              "베트남 목재협회와 첫 전수성 자동 도장 시범 라인 구축"
+            ]
+          },
+          {
+            "code": "Phase 02",
+            "year": "2029 — 2031",
+            "title": "스마트 전환",
+            "tagline": "디지털이 효율을 정의",
+            "items": [
+              "AI 비전 시스템 도입, 목재 결함 자동 식별, 컬러 일관성 30% 향상",
+              "\"Mt.H 도장 아카데미\" 개설, 3년간 500명의 전문 기술자 양성",
+              "고객 디지털 플랫폼: 온라인 주문, 배합 추적, 실시간 기술 문서",
+              "2공장(립응웬) 로봇 도장 라인 도입, 생산능력 +40%, 손실 -25%",
+              "베트남 가구 제조 빅3와 3년 클라우드 기술 서비스 계약 체결"
+            ]
+          },
+          {
+            "code": "Phase 03",
+            "year": "2032 — 2035",
+            "title": "생태계 리더",
+            "tagline": "지역 공동번영 · 지속가능 생태계",
+            "items": [
+              "동남아 R&D 센터 설립, 연 매출 4%를 열대기후 도료에 투자",
+              "미얀마, 캄보디아, 태국 자회사 설립, 완전한 유통망 구축",
+              "\"100% 포장 재활용 프로그램\" 시작, 베트남 재활용업체와 빈통 회수망",
+              "건축 도료 브랜드 출시, B2B에서 B2C 시장으로 확장",
+              "호치민시에 1,500 ㎡ 체험 센터 및 도장 실험실 설립"
+            ]
+          }
+        ],
+        "intro": "향후 10년간 Mt.H는 \"도료 제조사\"에서 \"도료 기술 솔루션 제공자\"로 전면 전환합니다. 전환 로드맵은 3단계로 추진됩니다: 그린 벤치마크 구축(2026-2028), 스마트 전환(2029-2031), 동남아 도료 생태계 리더(2032-2035). 각 단계마다 구체적인 KPI, 명확한 일정, 측정 가능한 고객 가치가 있습니다. 이는 마케팅 수사가 아닌, 고객·직원·다음 세대 환경에 대한 장기적 약속입니다."
+      },
+      "factories": {
+        "section_kicker": "생산 시설",
+        "section_title": "양 공장 · 공정 분업",
+        "headers": [
+          "항목",
+          "주공장 · 합환산 도료 VN",
+          "2공장 · 립응웬"
+        ],
+        "rows": [
+          [
+            "위치",
+            "빈즈엉 D4 도로",
+            "빈즈엉 떤푸옥칸"
+          ],
+          [
+            "대지 면적",
+            "12,400 ㎡",
+            "6,000 ㎡"
+          ],
+          [
+            "건축 면적",
+            "9,000 ㎡",
+            "4,000 ㎡"
+          ],
+          [
+            "연 매출",
+            "USD 14 M",
+            "USD 3.6 M"
+          ],
+          [
+            "연 생산",
+            "8,750 t",
+            "2,100 t"
+          ],
+          [
+            "주요 제품",
+            "NC / PU / UV / AC 목재 도료",
+            "수성 · 건축 · 홈"
+          ]
+        ],
+        "intro": "베트남 빈즈엉 성의 두 생산 기지 — 주공장 합환산 도료(베트남)와 2공장 립응웬 — 가 완전한 도료 생산 매트릭스를 구성합니다. 주공장은 NC, PU, UV, AC 등 고기능 목재 도료에 집중하며 연 8,750톤 생산능력; 2공장은 수성 도료, 건축 도료, 가정용품에 집중하며 연 2,100톤 생산능력. 두 공장의 명확한 분업과 상호 보완 공정으로 대량 주문의 규모와 소량 맞춤 주문의 정교함을 모두 충족합니다. 총 건축면적 13,000 ㎡, 총 부지 18,400 ㎡ — 수성과 유성, 자동과 수동, 표준과 맞춤을 한 곳에서 제공할 수 있는 베트남에서 손꼽히는 공급업체입니다."
+      },
+      "exhibitions": {
+        "section_kicker": "전시 기록",
+        "section_title": "국제 무대로",
+        "items": [
+          {
+            "date": "2024.03",
+            "name": "VIFA EXPO",
+            "place": "SECC, 호치민",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2024.08",
+            "name": "VIFA ASEAN",
+            "place": "SECC, 호치민",
+            "tag": "VIFA"
+          },
+          {
+            "date": "2025.03",
+            "name": "VIETBUILD",
+            "place": "하노이",
+            "tag": "VIETBUILD"
+          }
+        ],
+        "intro": "전시 참가는 단순한 제품 전시가 아닌 — 전 세계 가구 제조사와 대면 대화를 나누는 중요한 순간입니다. Mt.H는 베트남에서 가장 영향력 있는 세 가지 전시회 — VIFA EXPO, VIFA ASEAN, VIETBUILD — 에 지속적으로 참가하여 EU, 미국, 일본, 한국, 중국, 동남아 바이어와 디자이너에게 최신 수성 도료 기술, 컬러 트렌드, 환경 인증 진행 상황을 소개합니다. 매번 참가 시 \"부스 설치\"에 그치지 않고 기술 프리젠테이션, 고객 컬러 테스트 공간, 샘플 배합 상담을 준비해 모든 방문자가 구체적인 협력 가능성을 가져갈 수 있도록 합니다."
+      },
+      "values": {
+        "section_kicker": "핵심 가치",
+        "section_title": "윤리 · 전문성 · 국제성",
+        "items": [
+          {
+            "key": "ethics",
+            "title": "직업 윤리",
+            "desc": "우리는 최고 수준의 직업 윤리로 회사를 운영합니다 — 모든 도료 통, 모든 출하, 모든 견적이 정직과 투명성에 기반합니다. 안전은 언제나 우선이며, 환경 보호는 단순한 준수가 아닌 약속입니다. 직원, 고객, 토지에 책임을 다하는 기업만이 오래갈 수 있습니다."
+          },
+          {
+            "key": "pro",
+            "title": "전문성",
+            "desc": "도료는 화학, 재료 과학, 산업 미학이 결합된 깊은 학문입니다. 우리는 목재 가구 도료에 집중합니다 — 욕심 없이, 산만하지 않게. 기술자는 평균 12년 이상의 도장 경력을 갖추고 있어 조색, 도장 기법부터 고객 현장 지도까지 업계 최고의 전문 서비스 팀을 제공합니다."
+          },
+          {
+            "key": "intl",
+            "title": "국제",
+            "desc": "대만에서 시작, 베트남에 뿌리, 세계를 향해. ISO 9001, GREENGUARD GOLD, ISO 14064 국제 표준에 따라 진화하며, 75개 이상의 EU·미국·일본·한국·호주 다국적 가구 제조사에 수출합니다. 언어, 통화, 규제의 차이는 장벽이 아닌 글로벌 고객을 위한 자양분입니다."
+          },
+          {
+            "key": "strategy",
+            "title": "전략",
+            "desc": "단기 성과를 좇는 시대에 우리는 반대 길을 택합니다 — 연 매출 4%를 R&D에 투자하고, 10년 청사진으로 다음 세대를 설계합니다. 저 VOC 배합, AI 결함 검사, 동남아 지역 확장 — 모든 발걸음이 2035 비전을 위함입니다. 지속가능성은 구호가 아닌 전략 선택입니다."
+          },
+          {
+            "key": "customer",
+            "title": "고객",
+            "desc": "우리는 도료를 파는 것이 아니라 고객의 수율 파트너입니다. 기술자가 고객 공장에 상주해 공정을 최적화하고, 24시간 온라인 기술 상담, 즉시 샘플 조색 서비스 — 모두 협력에 포함됩니다. 고객의 성공이 곧 우리의 성공이며, 다른 정의는 없습니다."
+          },
+          {
+            "key": "quality",
+            "title": "품질",
+            "desc": "원료 조달, 배합 R&D, 생산, 출하 검사 — 모든 공정에 문서화된 표준과 제3자 감사가 있습니다. 독일, 이탈리아, 미국, 일본의 주원료를 고집합니다 — 도료 품질은 첫 1g의 안료에서 결정됩니다. 고객이 느끼는 색감은 보이지 않는 끈기에서 옵니다."
+          },
+          {
+            "key": "production",
+            "title": "생산",
+            "desc": "두 공장 총 18,400㎡, 연간 10,000톤의 유연한 공정, NC/PU/UV/AC 4계열 병행 생산이 가능합니다. 우리는 최대 규모가 아닌 가장 유연한 맞춤화 능력을 추구합니다 — 50kg 소량 주문과 50톤 대량 주문이 동일한 품질로 출하됩니다."
+          },
+          {
+            "key": "innovation",
+            "title": "혁신",
+            "desc": "혁신은 구호가 아닌 문화입니다. 2018년 수성 도료 R&D, 2024년 GREENGUARD GOLD 인증, 개발 중인 AI 도장 검사 시스템 — 모든 직원에게 개선 제안을 장려합니다. R&D 센터는 연 200건 이상의 제안을 받으며 평균 채택률 35% — 변화야말로 도료 산업의 상수입니다."
+          }
+        ]
+      },
+      "video_section": {
+        "section_kicker": "영상",
+        "section_title": "Mt.H 둘러보기"
+      },
+      "contact": {
+        "section_kicker": "연락처",
+        "section_title": "글로벌 기술 서비스 네트워크",
+        "vn_hub": "베트남 생산 거점",
+        "global": "글로벌 사무소",
+        "form_name": "성함",
+        "form_email": "이메일",
+        "form_phone": "전화번호",
+        "form_company": "회사명",
+        "form_message": "문의 내용",
+        "form_submit": "보내기",
+        "offices": [
+          {
+            "tag": "VN 주공장",
+            "name": "합환산 도료(베트남)",
+            "addr": "Lot M6, D4 St., Nam Tan Uyen IP, Binh Duong",
+            "phone": "+84 274 3686850"
+          },
+          {
+            "tag": "VN 2공장",
+            "name": "립응웬",
+            "addr": "Tan Phuoc Khanh, Binh Duong",
+            "phone": "+84 349 700 748"
+          },
+          {
+            "tag": "대만",
+            "name": "대만 사무소",
+            "addr": "타이중시 탄즈구 중산로 3단 625호",
+            "phone": "+886-4-2538-0349"
+          },
+          {
+            "tag": "중국",
+            "name": "선전 사무소",
+            "addr": "광둥성 선전시 바오안구 송강가도",
+            "phone": "+86-136-0258-6154"
+          }
+        ],
+        "intro": "베트남 두 공장에서 대만, 선전 사무소까지, Mt.H는 아시아 전역에 완전한 기술 서비스와 공급망 네트워크를 구축했습니다. 샘플 수령, 공장 방문 예약, 장기 공급 계약 논의, 현장 기술 지원 — 어떤 문의든 전문 팀이 1영업일 이내에 답변드립니다."
+      },
+      "footer": {
+        "tagline": "품질, 산처럼 흔들림 없이. 덮지 않고 보호.",
+        "rights": "© 2026 합환산 도료(베트남) 유한회사"
+      }
+    }
+  },
+  "images": {}
+}

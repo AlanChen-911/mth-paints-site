@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mt.H Paints — 合歡山塗料(越南)有限公司</title>
+<meta name="description" content="品質堅若如山。守護而非遮蓋。Mt.H Paints — 越南領先的木器傢俱噴塗解決方案。" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="stylesheet" href="main.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..800,0..100&family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header class="hdr" id="hdr">
+  <div class="hdr-inner">
+    <a href="#top" class="hdr-brand">
+      <span class="hdr-mark">M<span class="dot">·</span>H</span>
+      <span class="hdr-name">Mt.H Paints</span>
+    </a>
+
+    <nav class="hdr-nav" id="hdrNav">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#products" data-i18n="nav.products">Products</a>
+      <a href="#roadmap" data-i18n="nav.vision">Vision</a>
+      <a href="#factories" data-i18n="nav.factories">Facilities</a>
+      <a href="#exhibitions" data-i18n="nav.exhibitions">Exhibitions</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="hdr-tools">
+      <div class="lang-sw" id="langSwitch">
+        <button class="lang-btn" id="langBtn"><span id="langLabel">EN</span><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></button>
+        <ul class="lang-menu" id="langMenu">
+          <li><button data-lang="zh">繁體中文</button></li>
+          <li><button data-lang="vi">Tiếng Việt</button></li>
+          <li><button data-lang="en">English</button></li>
+          <li><button data-lang="ja">日本語</button></li>
+          <li><button data-lang="ko">한국어</button></li>
+        </ul>
+      </div>
+      <button class="hdr-burger" id="burger" aria-label="menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section class="hero" id="top">
+  <div class="hero-img" data-img-slot="hero_bg" style="background-image:url('https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=2400&q=85&fm=jpg&auto=format')"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <p class="eyebrow" data-i18n="hero.kicker">Since 1983 · Rooted in Vietnam</p>
+    <h1 class="hero-h1">
+      <span class="serif" data-i18n="hero.title_line1">Quality</span>
+      <span class="serif italic" data-i18n="hero.title_line2">as steady as a mountain.</span>
+    </h1>
+    <p class="hero-sub" data-i18n="hero.subtitle">…</p>
+    <div class="hero-meta">
+      <a href="#about" class="cta-link"><span data-i18n="hero.cta_primary">Meet Mt.H</span> <em>→</em></a>
+      <a href="#contact" class="cta-link muted"><span data-i18n="hero.cta_secondary">Contact sales</span></a>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span></span></div>
+</section>
+
+<!-- ─── MARQUEE ─── -->
+<section class="marquee">
+  <div class="marquee-track">
+    <span>GREENGUARD GOLD · 2024</span><span>·</span>
+    <span>ISO 9001 Certified</span><span>·</span>
+    <span>75+ Multinational Partners</span><span>·</span>
+    <span>EU · US · JP · KR · AU Export</span><span>·</span>
+    <span>Toy-grade Non-toxic Coatings</span><span>·</span>
+    <span>10,000 Tonnes Annual Capacity</span><span>·</span>
+    <span>GREENGUARD GOLD · 2024</span><span>·</span>
+    <span>ISO 9001 Certified</span><span>·</span>
+    <span>75+ Multinational Partners</span><span>·</span>
+    <span>EU · US · JP · KR · AU Export</span><span>·</span>
+    <span>Toy-grade Non-toxic Coatings</span><span>·</span>
+    <span>10,000 Tonnes Annual Capacity</span><span>·</span>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section class="sec sec-about" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="about.section_kicker">About Mt.H</p>
+      <h2 class="sec-h serif" data-i18n="about.section_title">A sustainable expedition.</h2>
+    </div>
+
+    <p class="sec-intro" data-i18n="about.intro">…</p>
+
+    <div class="about-grid">
+      <div class="about-prose">
+        <p class="lead" data-i18n="about.body">…</p>
+        <div class="stats-row" id="statsRow"></div>
+      </div>
+
+      <figure class="about-fig">
+        <div class="fig-img" data-img-slot="about_main" style="background-image:url('https://images.unsplash.com/photo-1503602642458-232111445657?w=1400&q=85&fm=jpg&auto=format')"></div>
+        <figcaption><span class="hairline"></span><span data-i18n="about.gm_role">General Manager</span></figcaption>
+      </figure>
+    </div>
+
+    <blockquote class="gm-quote">
+      <p class="serif" data-i18n="about.gm_quote">…</p>
+      <footer><strong data-i18n="about.gm_name">CHEN HE YANG</strong> · <span data-i18n="about.gm_title">From the General Manager</span></footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ─── TIMELINE ─── -->
+<section class="sec sec-timeline">
+  <div class="wrap">
+    <div class="sec-head sec-head-l">
+      <p class="eyebrow">1983 — 2026</p>
+      <h2 class="sec-h serif">Forty years, three continents.</h2>
+    </div>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<!-- ─── VIDEO 1: CORPORATE BRAND ─── -->
+<section class="sec sec-video sec-video-solo" id="video">
+  <div class="wrap">
+    <div class="sec-head sec-head-light">
+      <p class="eyebrow">Corporate Video · 企業形象</p>
+      <h2 class="sec-h serif">In motion.</h2>
+    </div>
+    <div class="vid-solo" id="videoSlot1"></div>
+  </div>
+</section>
+
+<!-- ─── PRODUCTS ─── -->
+<section class="sec sec-products" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="products.section_kicker">Product Lines</p>
+      <h2 class="sec-h serif" data-i18n="products.section_title">Spray coatings for wood furniture.</h2>
+    </div>
+
+    <p class="sec-intro" data-i18n="products.intro">…</p>
+
+    <div class="prod-pair">
+      <article class="prod">
+        <div class="prod-img-wrap">
+          <div class="prod-img" data-img-slot="prod_water" style="background-image:url('https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1400&q=85&fm=jpg&auto=format')"></div>
+          <span class="prod-num">01</span>
+        </div>
+        <div class="prod-body">
+          <p class="eyebrow" data-i18n="products.p1_subtitle">Eco-Friendly Water-based</p>
+          <h3 class="serif" data-i18n="products.p1_title">…</h3>
+          <p class="prod-copy" data-i18n="products.p1_desc">…</p>
+          <ul class="meta-list" data-i18n-list="products.p1_tags"></ul>
+        </div>
+      </article>
+
+      <article class="prod">
+        <div class="prod-img-wrap">
+          <div class="prod-img" data-img-slot="prod_oil" style="background-image:url('https://images.unsplash.com/photo-1538688554366-621d446302aa?w=1400&q=85&fm=jpg&auto=format')"></div>
+          <span class="prod-num">02</span>
+        </div>
+        <div class="prod-body">
+          <p class="eyebrow" data-i18n="products.p2_subtitle">Non-toxic Oil-based</p>
+          <h3 class="serif" data-i18n="products.p2_title">…</h3>
+          <p class="prod-copy" data-i18n="products.p2_desc">…</p>
+          <ul class="meta-list" data-i18n-list="products.p2_tags"></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="series" id="seriesGrid"></div>
+  </div>
+</section>
+
+<!-- ─── ROADMAP - dark section ─── -->
+<section class="sec sec-roadmap" id="roadmap">
+  <div class="wrap">
+    <div class="sec-head sec-head-light">
+      <p class="eyebrow" data-i18n="transformation.section_kicker">Vision · 企業願景</p>
+      <h2 class="sec-h serif" data-i18n="transformation.section_title">Technology-led. Green by design.</h2>
+    </div>
+
+    <p class="sec-intro sec-intro-light" data-i18n="transformation.intro">…</p>
+
+    <div class="phases" id="phases"></div>
+  </div>
+</section>
+
+<!-- ─── FACTORIES ─── -->
+<section class="sec sec-factories" id="factories">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="factories.section_kicker">Manufacturing</p>
+      <h2 class="sec-h serif" data-i18n="factories.section_title">Two facilities. One discipline.</h2>
+    </div>
+
+    <p class="sec-intro" data-i18n="factories.intro">…</p>
+
+    <table class="fac-tbl" id="facTable"></table>
+
+    <div class="fac-grid">
+      <figure class="fac-fig">
+        <div class="fig-img" data-img-slot="fac_main" style="background-image:url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1400&q=85&fm=jpg&auto=format')"></div>
+        <figcaption>Main · Nam Tan Uyen IP, Binh Duong</figcaption>
+      </figure>
+      <figure class="fac-fig">
+        <div class="fig-img" data-img-slot="fac_2" style="background-image:url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1400&q=85&fm=jpg&auto=format')"></div>
+        <figcaption>Plant 2 · Lap Nguyen, Binh Duong</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ─── VIDEO 2: COMPANY CULTURE ─── -->
+<section class="sec sec-video sec-video-solo sec-video-warm">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Behind the scenes · 公司文化</p>
+      <h2 class="sec-h serif">Our soft power.</h2>
+    </div>
+    <div class="vid-solo" id="videoSlot2"></div>
+  </div>
+</section>
+
+<!-- ─── EXHIBITIONS ─── -->
+<section class="sec sec-exh" id="exhibitions">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="exhibitions.section_kicker">Exhibition Record</p>
+      <h2 class="sec-h serif" data-i18n="exhibitions.section_title">On the international stage.</h2>
+    </div>
+
+    <p class="sec-intro" data-i18n="exhibitions.intro">…</p>
+
+    <div class="exh-list" id="exhGrid"></div>
+
+    <div class="exh-gallery">
+      <a class="exh-photo" href="https://vifaexpo.com/" target="_blank" rel="noopener" style="background-image:url('https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=900&q=85&fm=jpg&auto=format')">
+        <div class="exh-photo-overlay"><span class="exh-photo-tag">VIFA EXPO 2024</span><span class="exh-photo-cta">Visit official site →</span></div>
+      </a>
+      <a class="exh-photo" href="https://vifaasean.com/" target="_blank" rel="noopener" style="background-image:url('https://images.unsplash.com/photo-1503428593586-e225b39bddfe?w=900&q=85&fm=jpg&auto=format')">
+        <div class="exh-photo-overlay"><span class="exh-photo-tag">VIFA ASEAN</span><span class="exh-photo-cta">Visit official site →</span></div>
+      </a>
+      <a class="exh-photo" href="https://www.vietbuild.vn/" target="_blank" rel="noopener" style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=900&q=85&fm=jpg&auto=format')">
+        <div class="exh-photo-overlay"><span class="exh-photo-tag">VIETBUILD Hanoi</span><span class="exh-photo-cta">Visit official site →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── VALUES ─── -->
+<section class="sec sec-values">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="values.section_kicker">Core Values</p>
+      <h2 class="sec-h serif" data-i18n="values.section_title">Ethics. Expertise. International.</h2>
+    </div>
+    <div class="val-grid" id="valGrid"></div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section class="sec sec-contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="contact.section_kicker">Contact</p>
+      <h2 class="sec-h serif" data-i18n="contact.section_title">Global service network.</h2>
+    </div>
+
+    <p class="sec-intro" data-i18n="contact.intro">…</p>
+
+    <div class="contact-grid">
+      <div class="off-list" id="offList"></div>
+
+      <div class="form-card">
+        <div class="form-card-head">
+          <span class="form-card-eyebrow">📩 Send us a note</span>
+          <h3 class="serif">We'll respond within 1 business day.</h3>
+        </div>
+        <form class="form" id="inquiryForm">
+          <label><span>Name</span><input type="text" name="name" data-i18n-ph="contact.form_name" required /></label>
+          <label><span>Email</span><input type="email" name="email" data-i18n-ph="contact.form_email" /></label>
+          <label><span>Phone</span><input type="tel" name="phone" data-i18n-ph="contact.form_phone" /></label>
+          <label><span>Company</span><input type="text" name="company" data-i18n-ph="contact.form_company" /></label>
+          <label><span>Message</span><textarea name="message" rows="4" data-i18n-ph="contact.form_message" required></textarea></label>
+          <button type="submit"><span data-i18n="contact.form_submit">Send inquiry</span> <em>→</em></button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer class="ft">
+  <div class="wrap ft-inner">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <span class="hdr-mark">M<span class="dot">·</span>H</span>
+        <p class="ft-tag serif italic" data-i18n="footer.tagline">Quality, standing firm as a mountain.</p>
+      </div>
+      <nav class="ft-nav">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#products" data-i18n="nav.products">Products</a>
+        <a href="#roadmap" data-i18n="nav.vision">Vision</a>
+        <a href="#factories" data-i18n="nav.factories">Facilities</a>
+        <a href="#exhibitions" data-i18n="nav.exhibitions">Exhibitions</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        
+      </nav>
+    </div>
+    <div class="ft-cols" id="footerCols"></div>
+    <div class="ft-bot">
+      <small data-i18n="footer.rights">© 2026 He Huan Shan Paints (Vietnam) Co., Ltd</small>
+      <small><a href="#top">Back to top ↑</a></small>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

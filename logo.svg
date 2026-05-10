@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#00B5A0"/><stop offset="1" stop-color="#007F73"/>
+  </linearGradient></defs>
+  <path d="M5,52 Q5,48 8,44 L24,18 Q28,12 32,18 L38,28 Q42,22 46,28 L55,44 Q58,48 55,52 Z" fill="url(#g)"/>
+  <text x="68" y="38" font-family="Inter,sans-serif" font-weight="800" font-size="22" fill="#0F1B2D">Mt.H</text>
+  <text x="120" y="38" font-family="Inter,sans-serif" font-weight="700" font-size="22" fill="#007F73">Paints</text>
+</svg>
